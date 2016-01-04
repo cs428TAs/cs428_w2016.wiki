@@ -5,7 +5,7 @@
 1. ???
 
 ## Proposed Projects
-1. [Example](https://github.com/cs428TAs/cs428/wiki/BudgetTracker)
+1. [Smart Rock Climbing](https://github.com/cs428TAs/cs428_w2016/wiki/Smart-Rock-Climbing)
 
 
 **Project will continue**
