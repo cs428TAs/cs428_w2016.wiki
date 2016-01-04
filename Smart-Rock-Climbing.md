@@ -17,5 +17,5 @@ This project would be an awesome opportunity for anyone interested in:
 
 This team would have room for many people with varied interests. And perhaps best of all, the project would solve a real problem and be the basis of a potential business. So put your name below!
 
-## Interested Individuals
+### Interested Individuals
 - Kevin Reece
