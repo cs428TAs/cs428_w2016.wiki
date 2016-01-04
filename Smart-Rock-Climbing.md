@@ -1,6 +1,6 @@
 Athletes these days love data (e.g., running, biking, swimming, etc.). But no one has made anything that tracks data for climbers.
 
-Last semester, I was in the Crocker Innovation Fellowship, and my team did a lot of research validating a product that tracked climbing data and presented it to climbers. We talked to over 50 local climbers and the reaction was overwhelmingly positive. They want data! Specifically, we found they want to:
+Last semester, I was in the Crocker Innovation Fellowship, and my team did a lot of research validating the concept of a product that tracks climbing data and presents it to climbers. We talked to over 50 local climbers and the reaction was overwhelmingly positive. They want data! Specifically, we found they want to:
 - See their times and number of falls for a given climb over time
 - Compare their times and number of falls for a given climb with other climbers
 - See their improvement over time
