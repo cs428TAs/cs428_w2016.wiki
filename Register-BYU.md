@@ -1,5 +1,12 @@
 Registering for classes at BYU is painful. [RegisterBYU.com](http://registerbyu.com) aims to fix that.
 
+Here are some things the site does:
+* Filter classes instantly based on any string.
+* See all sections for a class and how they look on your calendar
+* Links to "RateMyProfessor"
+* Save your plan once you like your schedule
+* Batch register your entire plan at once.
+
 RegisterBYU has been a CS 428 project for 3 years, so you would be building on top of what others before you have done.
 The code can be found [here](https://github.com/registerbyu/registerbyu)
 
