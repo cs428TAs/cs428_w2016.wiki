@@ -13,6 +13,7 @@ Here is some fancy lingo that describes the tech of the project:
 * SOA
 * mongoDB
 * SaaS
+* Webapp
 * Docker
 * Continuous Integration
 * AWS
