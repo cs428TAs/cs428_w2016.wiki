@@ -29,8 +29,8 @@ Here is some fancy lingo that describes the tech of the project:
 * CAS
 
 The first year this was a project, it also went live. See some video's from past year projects:
-2014: https://youtu.be/0wVk-w1oHp8
-2015: https://youtu.be/mE9LeHeNwJU
+* 2014: [[https://youtu.be/0wVk-w1oHp8]]
+* 2015: [[https://youtu.be/mE9LeHeNwJU]]
 
 ### Interested Individuals
 * [put name here]
