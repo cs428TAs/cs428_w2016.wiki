@@ -6,4 +6,4 @@
 
 ## Proposed Projects
 1. (1) [Smart Rock Climbing](https://github.com/cs428TAs/cs428_w2016/wiki/Smart-Rock-Climbing)
-1. [Register-BYU]
+1. (Register-BYU)
