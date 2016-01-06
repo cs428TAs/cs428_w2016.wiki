@@ -5,6 +5,6 @@
 1. ???
 
 ## Proposed Projects
-1. (1) [Smart Rock Climbing](https://github.com/cs428TAs/cs428_w2016/wiki/Smart-Rock-Climbing)
+1. (1) [[Smart Rock Climbing]]
 1. (0) [[Register-BYU]]
 1. (# of interested individuals) Idea Name(link to page describing idea)
