@@ -1,5 +1,5 @@
 ##Overview
-In the past several years, K-12 schools have increasingly looked to get technology into the classrooms. One of the most high profile attempts was made by the LA Count School District who tried to get an Ipad with Pearson software into each of the students hands. It was to cost $1.3 billion. This program was plagued by a number of different issues and failed. However, I think it shows that there is a lot of room for innovation on this space and that can start with good software.
+In the past several years, K-12 schools have increasingly looked to get technology into the classrooms. One of the most high profile attempts was made by the LA Count School District who tried to get an Ipad with Pearson software into each of the students hands. It was to cost $1.3 billion. This program was plagued by a number of different issues and failed. However, I think it shows that there is a lot of room for innovation in this space and that can start with good software.
 Below is a link to an article about the LA School districts experience.
 [http://www.wired.com/2015/05/los-angeles-edtech/](http://www.wired.com/2015/05/los-angeles-edtech/)
 
