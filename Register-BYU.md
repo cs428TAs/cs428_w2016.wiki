@@ -9,7 +9,7 @@ Here are some things the site does:
 * Batch register your entire plan at once.
 But really you should just go try it out a little.
 
-RegisterBYU has been a CS 428 project for 3 years, so you would be building on top of what others before you have done.
+RegisterBYU has been a CS 428 project for the last 2 years, so you would be building on top of what others before you have done.
 The code can be found [here](https://github.com/registerbyu/registerbyu)
 
 Please note this project is sponsored by @nhumrich, you will be modifying LIVE code with real customers.
