@@ -2,7 +2,7 @@
 Team Balancer is a way to solve one of the most frustrating parts of playing games with friends: picking teams. 
 It's difficult to separate a group of people into two groups, even when everybody involved has a general idea of how good they are.
 
-Team Balancer does its best to split groups of people into teams that have equal chances of winning, allowing everybody to have fun.
+Team Balancer will split groups of people into teams that have as equal chances of winning as possible, allowing everybody to have fun.
 
 I've had this idea for a while, but it just isn't something that can be done solo. A few weekends of development got me a really lean version that could handle simple balancing. It's not a solo project.
 
