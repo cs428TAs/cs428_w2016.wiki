@@ -18,7 +18,7 @@ Android and iOS are the primary platforms.  If those two are completed fast enou
 
 ## Future after CS428
 
-I plan to release this game to the Apple App Store and the Google Play Store, possibly as a paid game.  If this project is begun, the team will decide how project ownership will work after the class ends and how profits (if any) are distributed.
+The plan is to release this game to the Apple App Store and the Google Play Store, possibly as a paid game.  The team will decide from the beginning how project ownership will work after the class ends and how profits (if any) are distributed.
 
 ## To be determined
 * What differences will the layers have?
