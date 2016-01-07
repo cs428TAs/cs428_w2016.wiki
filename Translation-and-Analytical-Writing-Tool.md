@@ -19,7 +19,7 @@ Possible ideas:
 * There are many more possibilities for this.
 
 ## Why it's useful
-Translators: One of the main things I do as a translator, or even for other communicative purposes, is search for words or phrases on Google to see how common they are compared to other words or phrases. See [here](http://corpus.byu.edu/) for a list of others text analytics tools used for such purposes, such as the Google Books corpora. We want to quickly compare different terms, how common they are, their definitions, and synonyms, without going to another screen and copying and pasting (or typing) over and over. There are already professional translation tools that do a pretty good job of letting you see such information on one screen. Our task is to make this automatic, web-based, and _simple_.
+Translators: One of the main things I do as a translator, or even for other communicative purposes, is search for words or phrases on Google to see how common they are compared to other words or phrases. See [here](http://corpus.byu.edu/) for a list of other text analytics tools used for such purposes, such as the Google Books corpora. We want to quickly compare different terms, how common they are, their definitions, and synonyms, without going to another screen and copying and pasting (or typing) over and over. There are already professional translation tools that do a pretty good job of letting you see such information on one screen. Our task is to make this automatic, web-based, and _simple_.
 
 Writers, students, poets: See previous paragraph.
 
