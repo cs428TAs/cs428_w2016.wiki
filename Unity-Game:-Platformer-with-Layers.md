@@ -2,7 +2,7 @@
 
 ## Game format
 
-This project is inspired by famous 2D [platformers](https://en.wikipedia.org/wiki/Platform_game), such as [Metroid](https://en.wikipedia.org/wiki/Metroid_(video_game)) and [Super Mario Bros.](https://en.wikipedia.org/wiki/Super_Mario_Bros.)
+This project is inspired by famous 2D [platformers](https://en.wikipedia.org/wiki/Platform_game), such as [Metroid](https://en.wikipedia.org/wiki/Metroid_(video_game)), [Super Mario Bros.](https://en.wikipedia.org/wiki/Super_Mario_Bros.) and [Wario Land](https://en.wikipedia.org/wiki/Virtual_Boy_Wario_Land)
 
 ![Metroid](http://cdn.makeagif.com/media/8-14-2015/wdqBJx.gif) ![Super Mario Bros](http://1.bp.blogspot.com/-7Oa8A45cnso/VLa_srIfqiI/AAAAAAAAyc0/UGIha9hdZ1Y/s1600/Super_Mario_Bros_(NES)_02.gif) ![Wario Land] (http://cdn.makeagif.com/media/1-07-2016/hIrRl9.gif)
 
