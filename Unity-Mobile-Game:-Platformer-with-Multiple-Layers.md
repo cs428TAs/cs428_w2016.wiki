@@ -27,3 +27,4 @@ The intent is for this project to be released on the Apple App Store and the Goo
 
 * [Dan Minert](https://github.com/Danation)
 * [Chris Prestwich](https://github.com/capchu)
+* [David Taylor](https://github.com/longlostbro)
