@@ -10,3 +10,4 @@ Simply put: We take the board game "Ticket to Ride" and make it a digital multip
 * David Taylor
 * Kenneth George
 * Drew Harker
+* Joey Nelson
