@@ -19,3 +19,4 @@ It's an interesting concept that could potentially break out beyond the class.
 
 ##Interested Individuals
 * Thomas Tingey
+* Zack Porter
