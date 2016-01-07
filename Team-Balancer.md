@@ -4,7 +4,7 @@ It's difficult to separate a group of people into two groups, even when everybod
 
 Team Balancer does its best to split groups of people into teams that have equal chances of winning, allowing everybody to have fun.
 
-I've had this idea for a while, but it just isn't something I can accomplish solo. A few weekends of development got me a really lean version that could handle simple balancing. It's not a solo project.
+I've had this idea for a while, but it just isn't something that can be done solo. A few weekends of development got me a really lean version that could handle simple balancing. It's not a solo project.
 
 ##Why would I put my name on this project?
 
