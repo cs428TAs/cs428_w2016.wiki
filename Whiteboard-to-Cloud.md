@@ -1,4 +1,3 @@
-## Whiteboard to Cloud
 
 Have you ever done a diagram on the whiteboard that you wanted to save online and edit later? That dream can become a reality. This application will take in a photo and output a diagram. It will do this using a Convolutional Neural Network.   
 
