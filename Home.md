@@ -15,4 +15,5 @@
 1. (2) [[Ticket to Ride]]
 1. (1) [[Whiteboard to Cloud]]
 1. (2) [[The Ghost App]]
+1. (1) [[Team-Balancer]]
 1. (# of interested individuals) Idea Name linked to page describing idea
