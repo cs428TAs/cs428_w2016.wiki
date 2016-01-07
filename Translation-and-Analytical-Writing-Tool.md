@@ -2,7 +2,9 @@ This was inspired by ideas to help translators, but it could be effectively used
 
 ## What it is
 Main idea: Conveniently display useful information about words or phrases in a text being written.
+
 This would be web-based (and could also be used on phones).
+
 Possible ideas:
 * Show how many search results the selected term has.
 * Show dictionary definitions.
@@ -25,8 +27,10 @@ Writers, students, poets: See previous paragraph.
 
 ## How it will be done
 Use a free web search API, such as [FAROO] (http://www.faroo.com/hp/api/api.html).
-To make it a better translation tool, we could use the [Microsoft Translator API] (https://www.microsoft.com/en-us/translator/translatorapi.aspx), also free, which offers a list of alternative translations, with rankings for how accurate each alternative is considered to be. Which APIs are used now isn't particularly important.
-APIs can be used for dictionary definitions and synonyms as well (aka outsourcing).
+
+To make it a better translation tool, we could use the [Microsoft Translator API] (https://www.microsoft.com/en-us/translator/translatorapi.aspx), also free, which offers a list of alternative translations, with rankings for how accurate each alternative is considered to be.
+
+APIs can be used for dictionary definitions and synonyms as well (aka outsourcing). Which APIs are used now isn't particularly important.
 
 ## So?
 Time is money for translators (and students writing essays), and a lot of money goes into translation. If this is done well, this could become a very popular tool, by many types of users.
