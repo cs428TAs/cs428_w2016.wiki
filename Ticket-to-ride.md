@@ -2,13 +2,6 @@ Simply put: We take the board game "Ticket to Ride" and make it a digital multip
 
 
 ### Interested Individuals
-*BCorrect. Once you reach the 195 attempted hours, you will no longer be eligible for federal financial aid, including loans. 
- 
-If you have extenuating circumstances for not graduating within this timeframe, please contact 801-422-7075 to make an appointment with an OneStop Counselor to discuss a possible petition.
- 
-Amber Robbins
-BYU Financial Aid Office
-OneStop Counselor Liaisonlaine McGary
 * Trent Hyer
 * Davis Hyer
 * Ray Nelson
