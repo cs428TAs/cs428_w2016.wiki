@@ -5,4 +5,5 @@ Simply put: We take the board game "Ticket to Ride" and make it a digital multip
 Blaine McGary,
 Trent Hyer,
 Davis Hyer,
-Ray Nelson
+Ray Nelson,
+Zachary Jensen
