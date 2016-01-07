@@ -12,7 +12,7 @@ I've had this idea for a while, but it just isn't something that can be done sol
     Team Balancer divides easily into self-contained sections, such as GUI, algorithm, database, and testing. It would be ideal, actually, if we had small groups of 2 or 3 join together.  
 
 2. You are interested in machine learning  
-    Although this project can be accomplished without machine learning, it is a really good fit for it.
+    Although this project can be accomplished without machine learning, it is a really good fit for it, and if we had enough people that would become a separate team.
 3. You like video games  
     How do you think we're going to make sure it balances games properly?  
     (Don't worry, professors, this won't be free license to play video games and bill for it. I'd be more than willing to discuss this if you are seriously concerned.)
