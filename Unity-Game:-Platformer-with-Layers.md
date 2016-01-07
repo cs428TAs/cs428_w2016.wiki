@@ -10,7 +10,11 @@ The chief "innovation" of this game is that it will be layered.  It will still l
 
 ## Game Engine / Programming Languages
 
-[Unity3D](https://unity3d.com/) engine.  Team developers will code in C#.
+[Unity3D](https://unity3d.com/) engine.
+
+<img src="http://3.bp.blogspot.com/-HejBks89eGk/U8ARo0xr7dI/AAAAAAAAA_o/muhelXuEyew/s1600/Screenshot+of+the+program.png" width="600" height="400" />
+
+Team developers will code in C#.
 
 ## Target platforms
 
