@@ -35,4 +35,4 @@ Assuming that team leads agree, the first phase of development would be dividing
 The name can be changed. The name I've put up for now is about information, not style.
 
 ##Interested Individuals
-Jonathan Kline
+Jonathan Kline (Management and Testing 1st choice, Core Development 2nd choice)
