@@ -41,3 +41,4 @@ The plan is to release this game to the Apple App Store and the Google Play Stor
 * [David Taylor](https://github.com/longlostbro)
 * Jacob Glad
 * Zack Porter
+* Chad Bacon
