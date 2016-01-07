@@ -34,6 +34,8 @@ Assuming that team leads agree, the first phase of development would be dividing
 ##Technologies
 Technologies will be decided by the individual teams, although database and core will have to coordinate in their decision.
 
+As far as transferring data between front-end and back-end, we'll use a FID-style protocol unless the chosen languages work together easily.
+
 ##Team Balancer? Am I supposed to trust a guy with that crappy of an imagination?
 The name can be changed. The name I've put up for now is about information, not style.
 
