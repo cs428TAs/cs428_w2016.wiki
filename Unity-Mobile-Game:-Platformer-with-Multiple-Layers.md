@@ -6,10 +6,13 @@ This game is inspired by famous 2D [platformers](https://en.wikipedia.org/wiki/P
 
 The chief "innovation" of this game is that it is layered.  It still appears 2D, but the playable character can move between multiple layers to achieve the game objectives.  Each layer can have different properties.
 
-To be determined:
+### To be determined
 * How are the layers different?
 * Is this a [Puzzle Platformer](https://en.wikipedia.org/wiki/Platform_game#Puzzle_platformers)?  Are there enemies?
 * Much more
+
+### Ideas (Feel free to add stuff here)
+* When you drop to a lower layer, the upper layer could still be visible (at lower opacity.)  And perhaps this could stack.  For example, if you're on the 3rd layer from the top, the 2nd layer would be visible at maybe 50% opacity and the top layer would be visible at maybe 25% opacity.
 
 ## Game engine
 
