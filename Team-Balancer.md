@@ -36,4 +36,4 @@ The name can be changed. The name I've put up for now is about information, not 
 
 ##Interested Individuals
 ###Please indicate preferences and whether or not you're with a group.
-Jonathan Kline (Management and Testing 1st choice, Core Development 2nd choice)
+Jonathan Kline (Management and Testing 1st choice, Core Development 2nd choice) [no group]
