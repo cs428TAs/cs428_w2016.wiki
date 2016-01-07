@@ -1,0 +1,28 @@
+# Multilayer platformer
+
+## Game format
+
+This game is inspired by famous 2D [platformers](https://en.wikipedia.org/wiki/Platform_game), such as [Prince of Persia](https://en.wikipedia.org/wiki/Prince_of_Persia_(1989_video_game)) and [Super Mario Bros.](https://en.wikipedia.org/wiki/Super_Mario_Bros.)
+
+The chief "innovation" of this game is that it is layered.  It still appears 2D, but the playable character can move between multiple layers to achieve the game objectives.  Each layer can have different properties.
+
+To be determined:
+* How are the layers different?
+* Is this a [Puzzle Platformer](https://en.wikipedia.org/wiki/Platform_game#Puzzle_platformers)?  Are there enemies?
+* Much more
+
+## Game engine
+
+[Unity3D](https://unity3d.com/).  This is a popular game engine.  Team developers will code in C#.
+
+## Target platforms
+
+Android and iOS.
+
+## Future after CS428
+
+The intent is for this project to be released on the Apple App Store and the Google Play Store, possibly as a paid game.  If this project is begun, the team will decide how project ownership will work after the class ends and how profits (if any) are distributed.
+
+## Interested Individuals
+
+* [Dan Minert](https://github.com/Danation)
