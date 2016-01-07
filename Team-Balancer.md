@@ -26,7 +26,7 @@ I've had this idea for a while, but it just isn't something that can be done sol
 ##What will this project look like?
 We need a minimum of 8 people. Anything less and it's just not going to work.  
 These people will fill in a few teams. We'll have a core development team (3-5), a front-end development team (2-3 and can be mobile development, depending on what the team lead wants,) and a back-end team (1-3). Yes, that's actually a minimum of 6, but that's without testers, project managers, and other roles, which we will need.
-Anything more than 13 people would let us try for something really cool like creating a small accompanying game.
+Anything more than 13 people would let us try for something really cool like creating a small accompanying game or adding machine learning elements, assuming we have interested individuals.
 
 I figure that the best approach would be based on using services, both for the experience and for the flexibility it adds.
 Assuming that team leads agree, the first phase of development would be dividing into teams, setting up the API's, and picking a primary test game. Second phase would be getting a MVP out. Third phase would be about polishing and trying to make sure that it really can balance.
