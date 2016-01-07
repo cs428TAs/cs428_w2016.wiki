@@ -21,7 +21,7 @@ I've had this idea for a while, but it just isn't something that can be done sol
     Balancing teams is a nice, focused challenge. Also, if we do a good job on this, you could use this for yourself.
 
 5. You like front-end and/or mobile development  
-    This needs to look great or people won't take it seriously. We need either at least one person with solid GUI experience or several people willing to work together and deal with the frustration together.
+    This needs to look great or people won't take it seriously. We need either at least one person with solid GUI experience or several people willing to work closely together.
 
 ##What will this project look like?
 We need a minimum of 8 people. Anything less and it's just not going to work.  
