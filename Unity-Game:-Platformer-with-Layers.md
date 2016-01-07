@@ -26,10 +26,10 @@ The plan is to release this game to the Apple App Store and the Google Play Stor
 
 ## To be determined
 * What differences will the layers have?
-* Is this a [Puzzle Platformer](https://en.wikipedia.org/wiki/Platform_game#Puzzle_platformers)?  Are there enemies?
-* What limitations does the character have?  Life? Energy? Size? Visibility?
-* Cool name
-* Much more
+* Should this be a [Puzzle Platformer](https://en.wikipedia.org/wiki/Platform_game#Puzzle_platformers)?  Should there be enemies?
+* What limitations should the character have?  Life? Energy? Size? Visibility?
+* A cool name is definitely needed
+* etc.
 
 ## Ideas (Feel free to add stuff here)
 * When you drop to a lower layer, the upper layer could still be visible (at lower opacity.)  And perhaps this could stack.  For example, if you're on the 3rd layer from the top, the 2nd layer would be visible at maybe 50% opacity and the top layer would be visible at maybe 25% opacity.
