@@ -6,7 +6,7 @@ This project is inspired by famous 2D [platformers](https://en.wikipedia.org/wik
 
 ![Metroid](http://cdn.makeagif.com/media/8-14-2015/wdqBJx.gif) ![Super Mario Bros](http://1.bp.blogspot.com/-7Oa8A45cnso/VLa_srIfqiI/AAAAAAAAyc0/UGIha9hdZ1Y/s1600/Super_Mario_Bros_(NES)_02.gif)
 
-The chief "innovation" of this game will be that it is layered.  It will still look 2D, but the playable character will need to move between multiple layers/planes to achieve the game objectives.
+The chief "innovation" of this game is that it will be layered.  It will still look 2D, but the playable character will need to move between multiple layers/planes to achieve the game objectives.
 
 ## Game Engine / Programming Languages
 
@@ -14,11 +14,11 @@ The chief "innovation" of this game will be that it is layered.  It will still l
 
 ## Target platforms
 
-Android and iOS.
+Android and iOS are the primary platforms.  If those two are completed fast enough, additional platforms may be considered.
 
 ## Future after CS428
 
-The intent is to release this game to the Apple App Store and the Google Play Store, possibly as a paid game.  If this project is begun, the team will decide how project ownership will work after the class ends and how profits (if any) are distributed.
+I plan to release this game to the Apple App Store and the Google Play Store, possibly as a paid game.  If this project is begun, the team will decide how project ownership will work after the class ends and how profits (if any) are distributed.
 
 ## To be determined
 * What differences will the layers have?
