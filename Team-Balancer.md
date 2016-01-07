@@ -25,7 +25,7 @@ I've had this idea for a while, but it just isn't something that can be done sol
 
 ##What will this project look like?
 We need a minimum of 8 people. Anything less and it's just not going to work.  
-The project requires a few teams. We'll have a core development team (3-5), a front-end development team (2-3 and can be mobile development, depending on what the team lead wants,) and a back-end team (1-3). Yes, that's actually a minimum of 6, but that's without testers, project managers, and other roles, which we will need.
+These people will fill in a few teams. We'll have a core development team (3-5), a front-end development team (2-3 and can be mobile development, depending on what the team lead wants,) and a back-end team (1-3). Yes, that's actually a minimum of 6, but that's without testers, project managers, and other roles, which we will need.
 Anything more than 13 people would let us try for something really cool like creating a small accompanying game.
 
 I figure that the best approach would be based on using services.
