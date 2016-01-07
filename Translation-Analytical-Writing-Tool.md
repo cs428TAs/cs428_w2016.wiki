@@ -10,7 +10,7 @@ Possible ideas:
 * Show information (such as number of search results) about alternative terms.
 * Convenient comparison of alternative words and their definitions.
 * As an user-selected option, color code the text to show which terms don't have many search results, and which do.
-* * Start with a default, but let users choose what quantities to use for each color.
+  * Start with a default, but let users choose what quantities to use for each color.
 * Allow users to upload a limited amount of text to search through to determine the frequency numbers instead of, or in addition to, using search results. This can be very significant for translators and others who want to write for a certain domain or in a certain style.
 * Have all this happen when the user highlights a word or multiple words.
 * The interface should display these things well (ambiguity++).
