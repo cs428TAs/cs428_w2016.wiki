@@ -2,5 +2,5 @@ Simply put: We take the board game "Ticket to Ride" and make it a digital multip
 
 
 ### Interested Individuals
-Blaine McGary 
+Blaine McGary
 Trent Hyer
