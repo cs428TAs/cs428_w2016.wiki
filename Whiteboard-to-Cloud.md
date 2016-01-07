@@ -39,3 +39,4 @@ I have a proof of concept implementation using a Support Vector Machine and a Hi
 ## Interested Individuals
 
 * Tyler Davis
+* Danny North
