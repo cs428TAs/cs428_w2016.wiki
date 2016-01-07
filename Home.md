@@ -17,5 +17,5 @@
 1. (2) [[The Ghost App]]
 1. (1) [[Team-Balancer]]
 1. (1) [[BYU Homework Notifier]]
-1. (1) [[Digital Waiter]]
+1. (1) [[Digital Wait Staff]]
 1. (# of interested individuals) Idea Name linked to page describing idea
