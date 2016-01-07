@@ -9,6 +9,7 @@ The chief "innovation" of this game is that it is layered.  It still appears 2D,
 ### To be determined
 * How are the layers different?
 * Is this a [Puzzle Platformer](https://en.wikipedia.org/wiki/Platform_game#Puzzle_platformers)?  Are there enemies?
+* What limitations does the character have?  Life? Energy? Size? Visibility?
 * Much more
 
 ### Ideas (Feel free to add stuff here)
