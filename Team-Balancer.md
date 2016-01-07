@@ -28,12 +28,15 @@ We need a minimum of 8 people. Anything less and it's just not going to work.
 These people will fill in a few teams. We'll have a core development team (3-5), a front-end development team (2-3 and can be mobile development, depending on what the team lead wants,) and a back-end team (1-3). Yes, that's actually a minimum of 6, but that's without testers, project managers, and other roles, which we will need.
 Anything more than 13 people would let us try for something really cool like creating a small accompanying game.
 
-I figure that the best approach would be based on using services.
+I figure that the best approach would be based on using services, both for the experience and for the flexibility it adds.
 Assuming that team leads agree, the first phase of development would be dividing into teams, setting up the API's, and picking a primary test game. Second phase would be getting a MVP out. Third phase would be about polishing and trying to make sure that it really can balance.
+
+##Technologies
+Technologies will be decided by the individual teams, although database and core will have to coordinate in their decision.
 
 ##Team Balancer? Am I supposed to trust a guy with that crappy of an imagination?
 The name can be changed. The name I've put up for now is about information, not style.
 
 ##Interested Individuals
 ####Please indicate preferences and whether or not you're with a group.
-Jonathan Kline (Management and Testing 1st choice, Core Development 2nd choice) [no group]
+Jonathan Kline (Management and Support 1st choice, Core Development 2nd choice) [no group]
