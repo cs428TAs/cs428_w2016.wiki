@@ -2,7 +2,9 @@
 
 ## Game format
 
-This game is inspired by famous 2D [platformers](https://en.wikipedia.org/wiki/Platform_game), such as [Prince of Persia](https://en.wikipedia.org/wiki/Prince_of_Persia_(1989_video_game)) and [Super Mario Bros.](https://en.wikipedia.org/wiki/Super_Mario_Bros.)
+This game is inspired by famous 2D [platformers](https://en.wikipedia.org/wiki/Platform_game), such as [Prince of Persia](https://en.wikipedia.org/wiki/Prince_of_Persia_(1989_video_game)), [Metroid](https://en.wikipedia.org/wiki/Metroid_(video_game)), and [Super Mario Bros.](https://en.wikipedia.org/wiki/Super_Mario_Bros.)
+
+![Prince of Persia](https://upload.wikimedia.org/wikipedia/en/9/9b/Prince_of_Persia_%281989_video_game%29_IBM_PC_Version_gameplay.gif) ![Metroid](http://cdn.makeagif.com/media/8-14-2015/wdqBJx.gif) ![Super Mario Bros](http://1.bp.blogspot.com/-7Oa8A45cnso/VLa_srIfqiI/AAAAAAAAyc0/UGIha9hdZ1Y/s1600/Super_Mario_Bros_(NES)_02.gif)
 
 The chief "innovation" of this game is that it is layered.  It still appears 2D, but the playable character can move between multiple layers to achieve the game objectives.  Each layer can have different properties.
 
