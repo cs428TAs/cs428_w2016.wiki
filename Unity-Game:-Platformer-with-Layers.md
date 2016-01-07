@@ -40,3 +40,4 @@ The plan is to release this game to the Apple App Store and the Google Play Stor
 * [Chris Prestwich](https://github.com/capchu)
 * [David Taylor](https://github.com/longlostbro)
 * [Ethan Neal](https://github.com/ethanln)
+* [Danny North](https://github.com/dnorth)
