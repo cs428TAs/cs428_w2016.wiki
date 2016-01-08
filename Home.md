@@ -5,11 +5,11 @@
 1. ???
 
 ## Proposed Projects
-1. (2) [[Smart Rock Climbing]]
+1. (3) [[Smart Rock Climbing]]
 1. (0) [[Register-BYU]]
 1. (2) [[K-12 Classroom Engagement Platform]]
-1. (5) [[Unity Game: Platformer with Layers]]
-1. (1) [[Ponderize App]]
+1. (6) [[Unity Game: Platformer with Layers]]
+1. (2) [[Ponderize App]]
 1. (1) [[Content Recommendation Engine]]
 1. (1) [[Seadlng]]
 1. (10) [[Ticket to Ride]]
