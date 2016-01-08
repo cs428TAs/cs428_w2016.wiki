@@ -13,3 +13,4 @@ Simply put: We take the board game "Ticket to Ride" and make it a digital multip
 * Joey Nelson
 * James Larsen
 * Ian Davies
+* Trevor Martin
