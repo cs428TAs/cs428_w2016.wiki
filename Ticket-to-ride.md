@@ -14,3 +14,4 @@ Simply put: We take the board game "Ticket to Ride" and make it a digital multip
 * James Larsen
 * Ian Davies
 * Trevor Martin
+* Jane Ostergar
