@@ -42,3 +42,4 @@ The plan is to release this game to the Apple App Store and the Google Play Stor
 * [Ethan Neal](https://github.com/ethanln)
 * [Danny North](https://github.com/dnorth)
 * [Tanner Madsen](https://github.com/tanmad21)
+* Luke Dickinson
