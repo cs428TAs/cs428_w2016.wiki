@@ -24,3 +24,4 @@ This team would have room for many people with varied interests. And perhaps bes
 - Kevin Reece
 - Zack Porter
 - Tanner Madsen
+- Jane Ostergar
