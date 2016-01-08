@@ -32,9 +32,11 @@ Web is the primary platform with the possibility of mobile in the future.
 The team and those already involved with seadlng would determine how project ownership will work after the class ends and how profits (if any) are distributed.
 
 ## To be determined
+* Should we keep the same coding stack or take the idea and rewrite it in a fresh stack?
 * Are there any additional features to add?
 
 ## Ideas (Feel free to add ideas)
+* Rewrite in react
 * (your idea here)
 
 ## Interested Individuals
