@@ -23,6 +23,6 @@
 16. (5) [[Data Driven C++ Game Engine]]
 17. (1) [[RoboTanks]]
 18. (1) [[Gift card/Store points exchange]]
-19. (1) [[Simple Multiplayer Mobile Minigames]]
+19. (2) [[Simple Multiplayer Mobile Minigames]]
 20. (1) [[Smash Bros styled game]]
 21. (# of interested individuals) Idea Name linked to page describing idea
