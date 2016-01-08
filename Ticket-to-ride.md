@@ -12,3 +12,4 @@ Simply put: We take the board game "Ticket to Ride" and make it a digital multip
 * Drew Harker
 * Joey Nelson
 * James Larsen
+* Ian Davies
