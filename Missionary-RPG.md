@@ -29,3 +29,4 @@ The Church hosts an annual game-making competition that we could enter using thi
 
 ## Those who are on the path that rocks
 * Justin Liu
+* David Taylor
