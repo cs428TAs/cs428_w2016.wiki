@@ -31,8 +31,13 @@ The plan is to release this game to the Apple App Store and the Google Play Stor
 * A cool name is definitely needed
 * etc.
 
-## Ideas (Feel free to add stuff here)
-* When you drop to a lower layer, the upper layer could still be visible (at lower opacity.)  And perhaps this could stack.  For example, if you're on the 3rd layer from the top, the 2nd layer would be visible at maybe 50% opacity and the top layer would be visible at maybe 25% opacity.
+## Ideas (feel free to add ideas to this section)
+
+When you drop to a lower layer, the upper layer could still be visible (at lower opacity.)  And perhaps this could stack.  For example, if you're on the 3rd layer from the top, the 2nd layer would be visible at maybe 50% opacity and the top layer would be visible at maybe 25% opacity.
+
+Something like this:
+
+![Layer 1](http://i.imgur.com/nuUE5jq.png) ![Layer 2](http://i.imgur.com/74ygnQj.png) ![Layer 3](http://i.imgur.com/FvKeFXI.png) ![Layer 4](http://i.imgur.com/NIMl09N.png)
 
 ## Interested Individuals
 
