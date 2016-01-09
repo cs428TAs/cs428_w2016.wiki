@@ -5,7 +5,7 @@
 1. ???
 
 ## Proposed Projects
-1. (4) [[Smart Rock Climbing]]
+1. (5) [[Smart Rock Climbing]]
 2. (0) [[Register-BYU]]
 3. (2) [[K-12 Classroom Engagement Platform]]
 4. (7) [[Unity Game: Platformer with Layers]]
@@ -16,7 +16,7 @@
 9. (3) [[Whiteboard to Cloud]]
 10. (5) [[The Ghost App]]
 11. (1) [[Team-Balancer]]
-12. (8) [[BYU Homework Notifier]]
+12. (9) [[BYU Homework Notifier]]
 13. (5) [[Digital Wait Staff]]
 14. (1) [[Red November]]
 15. (1) [[Translation and Analytical Writing Tool]]
@@ -26,6 +26,6 @@
 19. (2) [[Simple Multiplayer Mobile Minigames]]
 20. (2) [[Smash Bros styled game]]
 21. (1) [[MongoFiddle]]
-22. (2) [[Jumping Jerry (Unity Game)]]
+22. (3) [[Jumping Jerry (Unity Game)]]
 23. (1) [[Easy Party Game Platform]]
 24. (# of interested individuals) Idea Name linked to page describing idea
