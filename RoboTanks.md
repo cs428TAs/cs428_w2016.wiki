@@ -35,4 +35,5 @@ My dream is to reach out to a larger audience and create a community of players.
 ## List of Interested People
 
 * Nathan Davis
+* James Petmecky
 * (your name here)
