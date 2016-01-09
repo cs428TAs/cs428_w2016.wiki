@@ -21,3 +21,4 @@ It's an interesting concept that could potentially break out beyond the class.
 * Thomas Tingey
 * Zack Porter
 * Jacob Glad
+* Davis Hyer
