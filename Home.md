@@ -26,4 +26,5 @@
 19. (2) [[Simple Multiplayer Mobile Minigames]]
 20. (1) [[Smash Bros styled game]]
 21. (1) [[MongoFiddle]]
-21. (# of interested individuals) Idea Name linked to page describing idea
+22. (2) [[Jumping Jerry (Unity Game)]]
+23. (# of interested individuals) Idea Name linked to page describing idea
