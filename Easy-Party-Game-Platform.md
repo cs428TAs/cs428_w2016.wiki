@@ -1,4 +1,4 @@
-##Overview
+## Overview
 
 The goal of this project is to have a fun and awesome party game up and running for any number of individuals within 30 seconds. For anyone familiar with the Jackbox Party Pack available on [PC via Steam](http://store.steampowered.com/app/331670/) or on the [XBox1](http://store.xbox.com/en-US/Xbox-One/Games/The-Jackbox-Party-Pack/36d72f0a-b5aa-4010-8f9f-357ca00c6fe2) (among other platforms), this project aims to do something similar. By hosting a web application that functions as a game server and dashboard, any person with a smart phone or device capable of running an Internet browser can have an awesome local multiplayer gaming experience, no matter their background or previous experience.
 
@@ -8,7 +8,6 @@ For those inclined to watch rather than read, check out some videos of it in act
 
 * [Fibbage Trailer](https://www.youtube.com/watch?v=hqNaB_lW7oI)
 * [Jackbox Party Pack Trailer](https://www.youtube.com/watch?v=9mAPodL52Bk)
-
 
 ## Background
 
@@ -23,7 +22,8 @@ What I loved about the Jackbox Party Pack was that anyone with a smart phone [(w
 * Requires an upfront purchase, download (possibly), and install, which I think is not necessary. Perhaps a web application would be slightly less media heavy than the console or native application version, but it can easily be done.
 * The games themselves are somewhat static, without any future improvements planned. Their current business model is to sell the game pack at around $20, releasing a new version every year or so. I think there is so much more room for improvement and flexibility, discussed in the next section.
 
-##Proposed Solution
+## Proposed Solution
+
 Implement a web application that hosts a dashboard / portal, in addition to individual game screens that allow the users to interact with the game. This can be similar to the Jackbox Party Pack, but I envision the following improvements:
 * Sell the game as a service, that is instantly available. No upfront purchase, download, installation, etc. Go to the website, grab an account, purchase a game or round of games (cheap, $0.25, $0.50, etc.), and then pick a game. The main screen will give out a simple URL along with a code for the individuals to direct their phones to and start playing.
 * Allow community involvement. A main complaint in Fibbage (a game where you select a correct answer among lies provided by contestants) is that there are only 200 questions, and after a few parties, questions reappear. Provide a portal where questions and answers can be submitted, players can select to use their own question lists, and as a service, continue to provided questions.
@@ -32,7 +32,6 @@ Implement a web application that hosts a dashboard / portal, in addition to indi
 
 There are a whole lot of other solutions and features that could be added. Feel free to add on to the possible feature set.
 
-
 ### People that would be interested
 * Web Development
 * UX/UI
@@ -40,5 +39,8 @@ There are a whole lot of other solutions and features that could be added. Feel 
 * Networks
 * Game Developers
 
-##Why I want to do this?
+## Why I want to do this?
 This is an awesome premise that has a lot of potential to be improved upon. Any family gathering can be enlightened, any FHE can be made awesome, no more boring nights with the group of friends trying to figure out what to do. Spin up a game room, have everyone grab a phone, tablet, or computer, and game on.
+
+## Interested Persons
+[Sean Lane](https://github.com/seanlane)
