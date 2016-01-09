@@ -18,3 +18,7 @@ It would be awesome if at the beginning of the game, the player would be able to
 
 Preaching the gospel is not, by any means, a game. But I think this game would not only let teens get a feel for what missionary life is like, but it will also motivate them be more prepared and excited to serve their own missions. 
 The Church hosts an annual game-making competition that we could enter using this game. I think this game would do quite well, and it could reach out to a lot of people. I would like to make at least the Android and iOS versions of this game. 
+
+
+## Those who are on the path that rocks
+* Justin Liu
