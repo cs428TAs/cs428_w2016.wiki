@@ -16,7 +16,7 @@ There are many fun gospel-game parallels that can be formed, which can all be pa
 
 ## Future Expansion
 
-I was thinking of making multiple Missions, much like the different versions of Pokemon. Not only would the story change, but the backgrounds, sprites, and even some language nuances can change according to the different parts of the world that version of the game is. I'm still open to any ideas that could make this game even better, especially a way to include a multiplayer part of the game.
+I was thinking of making multiple Missions, much like the different versions of Pokemon. Not only would the story change, but the backgrounds, sprites, and foreign language nuances can change according to the different parts of the world that version of the game is. I'm still open to any ideas that could make this game even better, especially a way to include a multiplayer part of the game.
 
 Preaching the gospel is not, by any means, a game. But I think this game would not only let teens get a feel for what missionary life is like, but it will also motivate them be more prepared and excited to serve their own missions. 
 The Church hosts an annual game-making competition that we could enter using this game. I think this game would do quite well, and it could reach out to a lot of people. That's why the church is putting on this competition -- they are trying to use the power of gaming to help youth build their own testimony and pride of the gospel. 
