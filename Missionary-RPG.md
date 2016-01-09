@@ -7,6 +7,7 @@ If we speak in terms of Pokemon, I wanted to make a retro-styled RPG that would 
 ## Harvest Moon Aspect
 The Harvest Moon parts would include a set time-frame for each day, while allowing the player to choose what they do throughout the day. They would have to be accountable for things like getting to your apartment on time (otherwise you'll have negative consequences the next day due to lack of the Spirit). I also want to include a good story line that would help drive different events in the game.
 
+## Other ideas (feel free to add more)
 There are many fun gospel-game parallels that can be formed, which can all be part of the gameplay. Here are a few that I have thought of:
 
 * Stats = Christlike Attributes
@@ -18,6 +19,7 @@ There are many fun gospel-game parallels that can be formed, which can all be pa
 
 I was thinking of making multiple Missions, much like the different versions of Pokemon. Not only would the story change, but the backgrounds, sprites, and foreign language nuances can change according to the different parts of the world that version of the game is. I'm still open to any ideas that could make this game even better, especially a way to include a multiplayer part of the game.
 
+## The Potential
 Preaching the gospel is not, by any means, a game. But I think this game would not only let teens get a feel for what missionary life is like, but it will also motivate them be more prepared and excited to serve their own missions. 
 The Church hosts an annual game-making competition that we could enter using this game. I think this game would do quite well, and it could reach out to a lot of people. That's why the church is putting on this competition -- they are trying to use the power of gaming to help youth build their own testimony and pride of the gospel. 
 
