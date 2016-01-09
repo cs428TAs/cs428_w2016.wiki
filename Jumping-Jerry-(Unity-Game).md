@@ -28,7 +28,6 @@ HA Legends will retain all ownership of the app. The app will be released for fr
 If we decide to continue this project after CS 428 HA Legends may offer contracts for developers which would include a percentage of the profits made on additional premium content.
 
 ## **Interested Individuals**
-James Petmecky
-
-Thomas Jensen
+* James Petmecky
+* Thomas Jensen
  
