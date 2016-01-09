@@ -27,4 +27,5 @@
 20. (2) [[Smash Bros styled game]]
 21. (1) [[MongoFiddle]]
 22. (2) [[Jumping Jerry (Unity Game)]]
-23. (# of interested individuals) Idea Name linked to page describing idea
+23. (1) [[Easy Party Game Platform]]
+24. (# of interested individuals) Idea Name linked to page describing idea
