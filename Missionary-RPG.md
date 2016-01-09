@@ -5,7 +5,7 @@ Just think of this. Pokemon + Harvest Moon + Gospel = Awesome. This is an idea I
 If we speak in terms of Pokemon, I wanted to make a retro-styled RPG that would allow users to "catch" investigators (adding to your teaching pool), by going to town and "battling" (contacting) people on the street. According to their needs, you will be able to discern which spells (scriptures) will be most effective. These scriptures could be used in a form of memorization, so the player must know what that scripture is about to use it effectively in the game. Who knows, maybe even after people are baptized, they can help you "fight" (lesson with a member present)
 
 ## Harvest Moon Aspect
-The Harvest Moon parts would include a set time-frame for each day, while allowing the player to choose what they do throughout the day. They would have to be accountable for things like getting to your apartment on time (otherwise you'll have negative consequences the next day due to lack of the Spirit). I also want to include a good story line that would help drive different events in the game.
+The Harvest Moon parts would include a set time-frame for each day, while allowing the player to choose what they do throughout the day. They would have to be accountable for things like meeting with investigators on time and getting to their apartment on time at night (otherwise you'll have negative consequences the next day due to lack of the Spirit). I also want to include a good story line that would help drive different events in the game.
 
 ## Other ideas
 There are many fun gospel-game parallels that can be formed, which can all be part of the gameplay. Here are a few that I have thought of:
