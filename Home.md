@@ -21,10 +21,10 @@
 14. (1) [[Red November]]
 15. (1) [[Translation and Analytical Writing Tool]]
 16. (5) [[Data Driven C++ Game Engine]]
-17. (1) [[RoboTanks]]
+17. (2) [[RoboTanks]]
 18. (1) [[Gift card/Store points exchange]]
 19. (2) [[Simple Multiplayer Mobile Minigames]]
-20. (1) [[Smash Bros styled game]]
+20. (2) [[Smash Bros styled game]]
 21. (1) [[MongoFiddle]]
 22. (2) [[Jumping Jerry (Unity Game)]]
 23. (# of interested individuals) Idea Name linked to page describing idea
