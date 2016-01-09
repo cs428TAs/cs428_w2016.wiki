@@ -1,4 +1,4 @@
-#Phone Authentication
+#Phone Authentication App
 This is an idea to boost security and ease of login for a computer. The idea is to allow someone to use their phone to login or lock the screen of their computer. The idea is to use unique factors of the person's phone so that the key cannot be duplicated easily by another person. 
 
 #Proposed Features:
