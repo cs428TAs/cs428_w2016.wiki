@@ -1,8 +1,8 @@
 # Missionary RPG
-Just think of this. Pokemon + Harvest Moon + Gospel = Awesome. This is an idea I've been thinking about for a while, and I think it'd be a blast to make it.
+Just think of this. Pokemon + Harvest Moon + Gospel = Awesome. This is an idea I've been thinking about for a while, and I think it'd be a blast to make.
 
 ## Pokemon Aspect
-If we speak in terms of Pokemon, I wanted to make a retro-styled RPG that would allow users to "catch" investigators (adding to your teaching pool), by going to town and "battling" (contacting) people on the street. According to their needs, you will be able to discern which spells (scriptures) will be most effective. These scriptures could be used in a form of memorization, so the player must know what that scripture is about to use it effectively in the game. 
+If we speak in terms of Pokemon, I wanted to make a retro-styled RPG that would allow users to "catch" investigators (adding to your teaching pool), by going to town and "battling" (contacting) people on the street. According to their needs, you will be able to discern which spells (scriptures) will be most effective. These scriptures could be used in a form of memorization, so the player must know what that scripture is about to use it effectively in the game. Who knows, maybe even after people are baptized, they can help you "fight" (lesson with a member present)
 
 ## Harvest Moon Aspect
 The Harvest Moon parts would include a set time-frame for each day, while allowing the player to choose what they do throughout the day. They would have to be accountable for things like getting to your apartment on time (otherwise you'll have negative consequences the next day due to lack of the Spirit). I also want to include a good story line that would help drive different events in the game.
@@ -14,4 +14,7 @@ There are many fun gospel-game parallels that can be formed, which can all be pa
 * A pikachu that follows you around = your companion
 * Different towns = transfers, different areas
 
-The Church hosts a game-making competition that we could enter using this game. I'm think this game would do quite well. I would like to make at least Android and iOS versions of this game. 
+It would be awesome if at the beginning of the game, the player would be able to choose which Mission they are chosen to, and according to what they choose, the cities and languages change and stuff. Of course, this would be a future extension of the game, if we ever get there. 
+
+Preaching the gospel is not, by any means, a game. But I think this game would not only let teens get a feel for what missionary life is like, but it will also motivate them be more prepared and excited to serve their own missions. 
+The Church hosts an annual game-making competition that we could enter using this game. I think this game would do quite well, and it could reach out to a lot of people. I would like to make at least the Android and iOS versions of this game. 
