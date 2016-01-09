@@ -46,3 +46,5 @@ This is an awesome premise that has a lot of potential to be improved upon. Any 
 [Sean Lane](https://github.com/seanlane)
 
 [Tommy Jensen](https://github.com/Aitocir)
+
+[Ethan Neal](https://github.com/ethanln)
