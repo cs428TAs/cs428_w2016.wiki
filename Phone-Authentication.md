@@ -6,10 +6,10 @@ This is an idea to boost security and ease of login for a computer. The idea is 
 * Multi-factor authentication available as a setting to coincide with the current login password.
 
 #Required parts (depending on number of team members):
-*Phone app in Android and/or IOS
-*Computer application in Windows/Mac OS/Linux 
-*Research into how to implement the locking mechanism and security features for the computer. This would be the most difficult part.
-*Additional features if main part is completed could be to allow the phone to act as a remote for the computer to open certain apps (ex. Spotify/iTunes) and control them. 
+* Phone app in Android and/or IOS
+* Computer application in Windows/Mac OS/Linux 
+* Research into how to implement the locking mechanism and security features for the computer. This would be the most difficult part.
+* Additional features if main part is completed could be to allow the phone to act as a remote for the computer to open certain apps (ex. Spotify/iTunes) and control them. 
 
 #Interested Individuals
-*Kenneth George
+* Kenneth George
