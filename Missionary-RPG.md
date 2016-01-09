@@ -10,10 +10,11 @@ The Harvest Moon parts would include a set time-frame for each day, while allowi
 ## Other ideas
 There are many fun gospel-game parallels that can be formed, which can all be part of the gameplay. Here are a few that I have thought of:
 
-* Stats = Christlike Attributes
+* Stats = Christlike Attributes (Faith +1!)
 * Skills = Scriptures, Testimony topics, etc.
 * A pikachu that follows you around = your companion
 * Different towns = transfers, different areas
+* Navi = The Spirit (but much less annoying than Navi...more still and small)
 
 I'm still open to any ideas that could make this game even better, especially a way to include a multiplayer part of the game. If you think of anything, feel free to add it to the list above!
 
