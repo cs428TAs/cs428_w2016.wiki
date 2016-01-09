@@ -28,5 +28,5 @@
 21. (1) [[MongoFiddle]]
 22. (3) [[Jumping Jerry (Unity Game)]]
 23. (1) [[Easy Party Game Platform]]
-24. (1) [[Meal Planner App]]
+24. (1) [[Missionary RPG]]
 24. (# of interested individuals) Idea Name linked to page describing idea
