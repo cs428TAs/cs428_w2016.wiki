@@ -40,3 +40,4 @@ The plan is to release this app to the Apple App Store and the Google Play Store
 * Steve Pulsipher
 * [Nathan Davis](https://github.com/nathand8)
 * Chad Bacon
+* Jeffrey Bacon
