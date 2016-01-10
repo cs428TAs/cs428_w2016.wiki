@@ -37,4 +37,4 @@ My dream is to reach out to a larger audience and create a community of players.
 * Nathan Davis
 * James Petmecky
 * Tommy Jensen
-* (your name here)
+* [Tyson Decker](https://github.com/tdecker91)
