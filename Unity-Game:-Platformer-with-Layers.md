@@ -49,3 +49,4 @@ Something like this:
 * [Tanner Madsen](https://github.com/tanmad21)
 * [Luke Dickinson](https://github.com/lukeadickinson)
 * [Clint Day](https://github.com/wolf123450)
+* [Jeffrey Bacon](https://github.com/jeffreykbacon)
