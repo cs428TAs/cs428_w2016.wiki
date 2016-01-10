@@ -50,3 +50,5 @@ Drew Harker
 Tyler Hawkins
 
 Kenneth George
+
+[Tyson Decker](https://github.com/tdecker91)
