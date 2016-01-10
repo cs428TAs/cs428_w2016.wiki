@@ -11,8 +11,7 @@ The PewPew Engine is a new way to control your character on the screen. All it r
 ## **Game Mechanic**
 Tap to jump, or just say "boing!" (powered by the PewPew Engine with a pitch increase)
 Swipe down to duck, or just make a "crouching" sound. (powered by the PewPew Engine with a decrescendo)
-Move left by tilting the phone to the left.
-Move right by tilting the phone to the right.
+Move left and right with a "move in this direction" tap.
 Eat things by tapping on them when you are right next to them, or just stand by them and say "nom" (powered by the PewPew Engine with a staccato sound)
 The end goal is to save all of Jerry's friends before the timer runs out
 Replayability, earn achievements as you play / replay levels
