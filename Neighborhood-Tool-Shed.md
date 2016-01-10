@@ -25,3 +25,4 @@ This project is very flexible. It could be as simple as getting a community toge
 
 ## People in the neighborhood
 * Daniel Ribble
+* Joshua Katuka
