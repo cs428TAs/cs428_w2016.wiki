@@ -50,3 +50,4 @@ Something like this:
 * [Luke Dickinson](https://github.com/lukeadickinson)
 * [Clint Day](https://github.com/wolf123450)
 * [Jeffrey Bacon](https://github.com/jeffreykbacon)
+* [Tyler Hawkins](https://github.com/thawk55)
