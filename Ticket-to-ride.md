@@ -11,7 +11,7 @@ Simply put: We take the board game "Ticket to Ride" and make it a digital multip
 * Kenneth George
 * Drew Harker
 * Joey Nelson
-* James Larsen
+* [James Larsen](https://github.com/phobos2390)
 * Ian Davies
 * Chao Wang
 * Trevor Martin
