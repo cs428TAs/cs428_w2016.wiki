@@ -20,7 +20,7 @@
 13. (11) [[Digital Wait Staff]]
 14. (1) [[Red November]]
 15. (2) [[Translation and Analytical Writing Tool]]
-16. (5) [[Data Driven C++ Game Engine]] (Please add a description)
+16. (5) [[Data Driven C++ Game Engine]]
 17. (5) [[RoboTanks]]
 18. (1) [[Gift card/Store points exchange]]
 19. (9) [[Simple Multiplayer Mobile Minigames]]
