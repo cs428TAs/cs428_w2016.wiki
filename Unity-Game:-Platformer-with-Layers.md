@@ -53,3 +53,4 @@ Something like this:
 * [Tyler Hawkins](https://github.com/thawk55)
 * [Jeffrey Young](https://github.com/jeffreyyoung)
 * [Daniel Espinosa](https://github.com/belteshazzar543)
+* Eric Seaman
