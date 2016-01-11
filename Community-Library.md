@@ -13,3 +13,4 @@ This project would either be a responsive web app that works on mobile or a nati
 
 ### Interested Individuals
 * Tyler Hawkins
+*chao wang
