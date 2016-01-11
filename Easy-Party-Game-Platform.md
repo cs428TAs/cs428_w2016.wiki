@@ -50,3 +50,5 @@ This is an awesome premise that has a lot of potential to be improved upon. Any 
 [Ethan Neal](https://github.com/ethanln)
 
 [Blaine McGary]
+
+Aaron Monson
