@@ -30,6 +30,6 @@
 23. (4) [[Easy Party Game Platform]]
 24. (3) [[Missionary RPG]]
 25. (1) [[Community Library]]
-26. (1) [[Phone Authentication App]]
+26. (2) [[Phone Authentication App]]
 27. (5) [[Neighborhood Tool Shed]]
 24. (# of interested individuals) Idea Name linked to page describing idea
