@@ -32,3 +32,4 @@ The team would determine how project ownership will work after the class ends an
 ## Interested Individuals
 * Bret Anderson
 * Zack Porter
+* Steven Carroll
