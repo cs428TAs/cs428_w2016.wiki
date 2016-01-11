@@ -21,3 +21,4 @@ Elder Durrant gave a [talk](https://www.lds.org/general-conference/2015/10/my-he
 * Davis Hyer
 * Jordan Millard
 * Paul Soderquist
+* Steven Carroll
