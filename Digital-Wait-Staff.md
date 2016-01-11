@@ -29,3 +29,4 @@ It's an interesting concept that could potentially break out beyond the class.
 * Hayden Newey
 * Caleb Tonkinson  
 * [Sean Lane](https://github.com/seanlane)
+* Joshua Katuka
