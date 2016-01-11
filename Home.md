@@ -31,5 +31,5 @@
 24. (3) [[Missionary RPG]]
 25. (1) [[Community Library]]
 26. (2) [[Phone Authentication App]]
-27. (5) [[Neighborhood Tool Shed]]
+27. (6) [[Neighborhood Tool Shed]]
 24. (# of interested individuals) Idea Name linked to page describing idea
