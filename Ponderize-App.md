@@ -19,3 +19,4 @@ Elder Durrant gave a [talk](https://www.lds.org/general-conference/2015/10/my-he
 * Tyler Davis
 * Tanner Madsen
 * Davis Hyer
+* Jordan Millard
