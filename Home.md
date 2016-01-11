@@ -14,7 +14,7 @@
 7. (1) [[Seadlng]]
 8. (15) [[Ticket to Ride]]
 9. (4) [[Whiteboard to Cloud]]
-10. (7) [[The Ghost App]]
+10. (8) [[The Ghost App]]
 11. (1) [[Team-Balancer]]
 12. (14) [[BYU Homework Notifier]]
 13. (9) [[Digital Wait Staff]]
