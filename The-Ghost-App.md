@@ -45,3 +45,4 @@ The plan is to release this app to the Apple App Store and the Google Play Store
 * Hayden Newey
 * Kenneth George
 * Aaron Monson
+* [Andrew Wheeler](https://github.com/awheeler294)
