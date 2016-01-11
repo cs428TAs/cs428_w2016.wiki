@@ -52,3 +52,4 @@ Something like this:
 * [Jeffrey Bacon](https://github.com/jeffreykbacon)
 * [Tyler Hawkins](https://github.com/thawk55)
 * [Jeffrey Young](https://github.com/jeffreyyoung)
+* [Daniel Espinosa](https://github.com/belteshazzar543)
