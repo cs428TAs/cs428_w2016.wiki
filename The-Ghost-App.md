@@ -44,3 +44,4 @@ The plan is to release this app to the Apple App Store and the Google Play Store
 * Brandt Elison
 * Hayden Newey
 * Kenneth George
+* Aaron Monson
