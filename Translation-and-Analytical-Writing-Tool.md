@@ -38,3 +38,4 @@ Time is money for translators (and students writing essays), and a lot of money 
 ## Interested individuals
 * Joshua Mathias
 * Ken Reese
+* Paul Soderquist
