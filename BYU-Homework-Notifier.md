@@ -42,6 +42,7 @@ The plan is to release this game to the Apple App Store and the Google Play Stor
 * Jacob Glad
 * Zack Porter
 * Chad Bacon
+* Chao Wang
 * Tanner Madsen
 * Ethan Neal
 * Steve Pulsipher
