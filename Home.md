@@ -17,7 +17,7 @@
 10. (9) [[The Ghost App]]
 11. (1) [[Team-Balancer]]
 12. (14) [[BYU Homework Notifier]]
-13. (10) [[Digital Wait Staff]]
+13. (11) [[Digital Wait Staff]]
 14. (1) [[Red November]]
 15. (2) [[Translation and Analytical Writing Tool]]
 16. (5) [[Data Driven C++ Game Engine]] (Please add a description)
