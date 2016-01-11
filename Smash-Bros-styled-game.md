@@ -6,4 +6,3 @@ Be part of a team to create a Smash style game for web, android, and iOs. Some o
 * James Petmecky
 * Levi Rodriguez
 * Jeffrey Bacon
-* Daniel Espinosa
