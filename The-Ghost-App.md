@@ -43,3 +43,4 @@ The plan is to release this app to the Apple App Store and the Google Play Store
 * Jeffrey Bacon
 * Brandt Elison
 * Hayden Newey
+* Kenneth George
