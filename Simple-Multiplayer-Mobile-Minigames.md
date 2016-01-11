@@ -56,3 +56,5 @@ Kenneth George
 [Chris Prestwich](https://github.com/capchu)
 
 [Jeffrey Young](https://github.com/jeffreyyoung)
+
+Daniel Espinosa
