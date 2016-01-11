@@ -42,3 +42,4 @@ I have a proof of concept implementation using a Support Vector Machine and a Hi
 * Danny North
 * Steve Pulsipher
 * Caleb Tonkinson
+* Joshua Katuka
