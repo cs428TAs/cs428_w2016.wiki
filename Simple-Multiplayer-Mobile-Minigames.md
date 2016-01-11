@@ -47,7 +47,7 @@ Luke Dickinson
 
 Drew Harker
 
-Tyler Hawkins
+[Tyler Hawkins](https://github.com/thawk55)
 
 Kenneth George
 
