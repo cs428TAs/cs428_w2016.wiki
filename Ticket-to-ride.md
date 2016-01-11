@@ -19,3 +19,4 @@ Simply put: We take the board game "Ticket to Ride" and make it a digital multip
 * Spencer Krieger
 * Kyle Pontius
 * Ken Reese
+* [Christopher Ward](https://github.com/cward5)
