@@ -13,3 +13,4 @@ This is an idea to boost security and ease of login for a computer. The idea is 
 
 #Interested Individuals
 * Kenneth George
+* Blaine McGary
