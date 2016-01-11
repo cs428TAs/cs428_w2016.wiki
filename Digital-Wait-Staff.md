@@ -27,4 +27,5 @@ It's an interesting concept that could potentially break out beyond the class.
 * Kyle Pontius
 * Andrew Wallace
 * Hayden Newey
-* Caleb Tonkinson
+* Caleb Tonkinson  
+* [Sean Lane](https://github.com/seanlane)
