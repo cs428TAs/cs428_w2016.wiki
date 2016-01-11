@@ -30,3 +30,4 @@ It's an interesting concept that could potentially break out beyond the class.
 * Caleb Tonkinson  
 * [Sean Lane](https://github.com/seanlane)
 * Joshua Katuka
+* Michael Call
