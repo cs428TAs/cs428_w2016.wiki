@@ -29,4 +29,3 @@ This project is very flexible. It could be as simple as getting a community toge
 * [Clint Day](https://github.com/wolf123450)
 * Joshua Mathias
 * Andrew Wallace
-*test
