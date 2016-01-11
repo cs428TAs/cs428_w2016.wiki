@@ -56,3 +56,4 @@ Something like this:
 * [Eric Seaman](https://github.com/seamane)
 * [Christopher Ward](https://github.com/cward5)
 * [Andrew Wheeler](https://github.com/awheeler294)
+* [James Larsen](https://github.com/phobos2390)
