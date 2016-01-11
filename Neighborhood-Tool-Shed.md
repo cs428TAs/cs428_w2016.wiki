@@ -28,3 +28,4 @@ This project is very flexible. It could be as simple as getting a community toge
 * Joshua Katuka
 * [Clint Day](https://github.com/wolf123450)
 * Joshua Mathias
+* Andrew Wallace
