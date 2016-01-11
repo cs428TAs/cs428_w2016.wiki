@@ -31,3 +31,5 @@ This project is very flexible. It could be as simple as getting a community toge
 * Andrew Wallace
 * [Dan Minert](https://github.com/Danation)
 * Jordan Millard
+* Paul Cloward
+* Aaron Sheffield
