@@ -55,3 +55,4 @@ Something like this:
 * [Daniel Espinosa](https://github.com/belteshazzar543)
 * Eric Seaman
 * [Christopher Ward](https://github.com/cward5)
+* [Andrew Wheeler](https://github.com/awheeler294)
