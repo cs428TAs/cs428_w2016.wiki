@@ -11,7 +11,7 @@
 4. (16) [[Unity Game: Platformer with Layers]]
 5. (5) [[Ponderize App]]
 6. (1) [[Content Recommendation Engine]]
-7. (2) [[Seadling]]
+7. (2) [[Seadlng]]
 8. (18) [[Ticket to Ride]]
 9. (4) [[Whiteboard to Cloud]]
 10. (10) [[The Ghost App]]
