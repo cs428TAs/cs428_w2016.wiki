@@ -1,5 +1,11 @@
-Use C++ to build a data driven game engine.
-* What does this mean?
+### Goals
+* Use C++ to build a data driven game engine
+* Capable of Building a Diablo Style Game
+* Use SFML
+* Build an effects system
+* Build Math Library
+* Build Real-time Raytracing
+* Single Character possessed and movable in 3D world
 
 ### Supporters
  - Joseph Gremlich
