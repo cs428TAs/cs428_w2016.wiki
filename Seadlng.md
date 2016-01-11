@@ -42,3 +42,4 @@ The team and those already involved with seadlng would determine how project own
 ## Interested Individuals
 * Bret Anderson
 * Paul Soderquist
+* Will VanDenBerghe
