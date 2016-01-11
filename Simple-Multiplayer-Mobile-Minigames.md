@@ -58,3 +58,5 @@ Kenneth George
 [Jeffrey Young](https://github.com/jeffreyyoung)
 
 [Daniel Espinosa](https://github.com/belteshazzar543)
+
+[Dan Minert](https://github.com/Danation)
