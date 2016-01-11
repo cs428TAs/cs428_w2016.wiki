@@ -5,6 +5,9 @@
 * Build an effects system
 * Build Math Library
 * Build Real-time Raytracing
+* Build Messaging System
+* Build Logging System
+* Build AI simple system
 * Single Character possessed and movable in 3D world
 
 ### Supporters
