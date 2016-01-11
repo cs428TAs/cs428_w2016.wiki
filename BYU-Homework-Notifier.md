@@ -51,3 +51,4 @@ The plan is to release this game to the Apple App Store and the Google Play Stor
 * Kyle Pontius
 * [Tyson Decker](https://github.com/tdecker91)
 * Andrew Wallace
+* [Chris Prestwich](https://github.com/capchu)
