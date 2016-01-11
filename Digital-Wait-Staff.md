@@ -25,3 +25,4 @@ It's an interesting concept that could potentially break out beyond the class.
 * Chad Bacon
 * Levi Rodriguez
 * Kyle Pontius
+* Andrew Wallace
