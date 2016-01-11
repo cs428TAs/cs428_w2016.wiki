@@ -31,3 +31,4 @@ The Church hosts an annual game-making competition that we could enter using thi
 * Justin Liu
 * David Taylor
 * [Trent Hyer](https://github.com/thyer)
+* [Christopher Ward](https://github.com/cward5)
