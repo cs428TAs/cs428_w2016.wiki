@@ -30,3 +30,4 @@ This project is very flexible. It could be as simple as getting a community toge
 * Joshua Mathias
 * Andrew Wallace
 * [Dan Minert](https://github.com/Danation)
+* Jordan Millard
