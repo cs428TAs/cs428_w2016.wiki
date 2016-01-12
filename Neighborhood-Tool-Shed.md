@@ -24,19 +24,19 @@ This project is very flexible. It could be as simple as getting a community toge
 
 
 ## People in the neighborhood
-* Daniel Ribble
-* Joshua Katuka
-* [Clint Day](https://github.com/wolf123450)
-* Joshua Mathias
-* Andrew Wallace
-* [Dan Minert](https://github.com/Danation)
-* Jordan Millard
-* Paul Cloward
-* Aaron Sheffield
-* Aaron Monson
-* Daniel Espinosa
-* Garrett Cox
-* Zachary Johnson
-* Adrian Foong
-* Garrett Hartley
-* Jacob Holloway
+1. Daniel Ribble
+1. Joshua Katuka
+1. [Clint Day](https://github.com/wolf123450)
+1. Joshua Mathias
+1. Andrew Wallace
+1. [Dan Minert](https://github.com/Danation)
+1. Jordan Millard
+1. Paul Cloward
+1. Aaron Sheffield
+1. Aaron Monson
+1. Daniel Espinosa
+1. Garrett Cox
+1. Zachary Johnson
+1. Adrian Foong
+1. Garrett Hartley
+1. Jacob Holloway
