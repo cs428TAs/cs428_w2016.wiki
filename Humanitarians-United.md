@@ -13,12 +13,18 @@ We will need a special focus on security, due to the fact that people will be se
 # Technologies
 Here is some fancy lingo that describes the tech of the project:
 
-bootstrap\n
-angular-js\n
+bootstrap
+
+angular-js
+
 node.js
+
 mongoDB
+
 java?
+
 Swift?
+
 other?
 
 # Interested Individuals
