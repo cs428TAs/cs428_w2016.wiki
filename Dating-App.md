@@ -15,9 +15,9 @@ The general UX will be as follows:
 
 6. Date occurs. User goes out with Sally at the suggested time. Sally is insane, and the date goes terribly.
 
-7. User logs in to application, and is prompted to review the date with Sally. The review process is not simply superficial, but rather allows us to ensure Sally is not using the app for nefarious purposes.
+7. User logs in to application, and is prompted to review the date with Sally. The review process is not simply superficial, but rather allows us to ensure Sally is not using the app for nefarious purposes. Reviews will take into consideration a user's looks, attitude, behavior, and anything else we think would help. 
 
-8. After x amount of dates, Sally will see her ratings. Other users will now be able to see that Sally is crazy and should be left alone.
+8. After x amount of dates, Sally will see her ratings. Other users will be able to see that Sally is crazy and should be left alone. This right here is a key aspect of the app. Prevents sketchy users, and ensures users know who they are meeting before finding themselves alone with someone they met online.
 
 ## Technology
 Start with a mobile friendly web application, or possibly an iPhone/Android app.
