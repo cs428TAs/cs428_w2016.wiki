@@ -54,3 +54,4 @@ The plan is to release this game to the Apple App Store and the Google Play Stor
 * [Chris Prestwich](https://github.com/capchu)
 * Michael Call
 * Steven Carroll
+* [Justin Liu](https://github.com/liukaichi)
