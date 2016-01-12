@@ -60,3 +60,5 @@ Kenneth George
 [Daniel Espinosa](https://github.com/belteshazzar543)
 
 [Dan Minert](https://github.com/Danation)
+
+Steve Pulsipher
