@@ -1,7 +1,8 @@
+## Premise
 Despite the variety of dating applications available, very few, if any, are successful in actually getting users out on dates.
 My idea is to combine the successful concepts from a variety of applications, and bring them together in one application.
 The general UX will be as follows:
-## Premise
+
 1) User logs in to app through FaceBook or Google account. If this is the user's first time logging in, they are asked to setup their account. They will provide photos, answer some basic questions, and other basic profile setup.
 
 2) User will provide information about the type of date they are looking to go on, and submit it. This will be a form of sorts, that takes into consideration they date/time they want to out, the activity they are interested in (movie, dinner, etc.), as well as whether they want this to be a double or group date.
