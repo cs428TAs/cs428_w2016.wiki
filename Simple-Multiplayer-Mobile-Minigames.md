@@ -64,3 +64,5 @@ Kenneth George
 [Justin Liu](https://github.com/liukaichi)
 
 Steve Pulsipher
+
+Adrian Foong
