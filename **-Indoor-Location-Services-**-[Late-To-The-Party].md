@@ -35,7 +35,7 @@ All these, and many more scenarios, are problems we all see frequently ~~(especi
 Enter indoor location services.
 
 ## Where does indoor location come from?
-A company named [Indoor Atlas](https://www.indooratlas.com/) has created an incredible technology that uses magnetic fields in buildings to map the user's location down to feet. ([Click For Video](https://vimeo.com/107898476))
+A company named [Indoor Atlas](https://www.indooratlas.com/) has created an incredible technology that uses magnetic fields in buildings to map the user's location down to less than a few feet. ([Click For Video](https://vimeo.com/107898476))
 
 ## How many people do we need?
 With this idea, opportunity is proportional to the number of great team members! It's easy to see how this location technology could be used to find a room in a hospital, but there's clear potential here for **_socializing_** the app, connecting friends/family, or even creating an advertising platform for shoppers and their stores. That means we need:
