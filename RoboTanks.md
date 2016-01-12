@@ -41,3 +41,4 @@ My dream is to reach out to a larger audience and create a community of players.
 * [Sean Lane](https://github.com/seanlane)
 * Steve Pulsipher
 * Bentz Edwards
+* [JanPaul Bergeson](https://github.com/japhib)
