@@ -1,3 +1,11 @@
+
+** PLEASE DON'T FORGET TO UPDATE THE PROJECT PERSON COUNT WHEN SIGNING UP **
+
+# Interested Individuals
+* Kyle Pontius
+
+***
+
 # Have you ever tried to...
 * Find a friend at a basketball game?
 * Find a classroom on the first day of class?
@@ -35,10 +43,5 @@ With all this technological prowess, we need real leaders who can step up and en
 Without a doubt, this is a technology that has serious potential. It's usability in the field is relatively new, so big companies are jumping on board quickly. Seriously, anyone in the iBeacon (Apple's Bluetooth Beacon) space can tell you things are moving quickly. If this app proves as viable and useful as the prospects appear, this will undoubtedly have potential to continue on. If this occurs, we'll take due time to review the interest of team members of have participated and the opportunities available in moving forward. While the project's Intellectual Property Rights remain with me, this cannot get off the ground or function in any way without top-notch developers/leaders like you.
 ## Why do we need **you**?
 Let's face it, you've been around the ~~byte~~ block a time or two, you're a powerhouse developer/leader. You want a real technical challenge, something that isn't just the next CS340 project. Admittedly, iOS is my specialty, but beyond that I need to rely on you. Put your name at the bottom, let's make this happen.
-
-** PLEASE DON'T FORGET TO UPDATE THE PROJECT TOTAL WHEN SIGNING UP **
-
-### Who like this?
-* Kyle Pontius
 
 EMAIL ME WITH IDEAS & QUESTIONS: Kyle Pontius - kbpontius@gmail.com
