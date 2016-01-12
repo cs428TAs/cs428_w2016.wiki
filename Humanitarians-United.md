@@ -30,3 +30,4 @@ other?
 # Interested Individuals
 1. Ian Davies
 2. Zachary Jensen
+3. Trevor Martin
