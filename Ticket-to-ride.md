@@ -2,7 +2,7 @@ Simply put: We take the board game "Ticket to Ride" and make it a digital multip
 
 
 ### Interested Individuals
-* Blaine McGary
+1 Blaine McGary
 * [Trent Hyer](https://github.com/thyer)
 * Davis Hyer
 * Ray Nelson
