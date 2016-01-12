@@ -38,3 +38,4 @@ If we decide to continue this project after CS 428 HA Legends may offer contract
 * Tyler Hawkins  
 * [Sean Lane](https://github.com/seanlane)
 * Eric Seaman 
+* Jameson Saunders
