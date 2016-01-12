@@ -19,3 +19,6 @@ The general UX will be as follows:
 7) User logs in to application, and is prompted to review the date with Sally. The review process is not simply superficial, but rather allows us to ensure Sally is not using the app for nefarious purposes.
 
 8) After x amount of dates, Sally will see her ratings. Other users will now be able to see that Sally is crazy and should be left alone.
+
+## Interested Individuals
+*Zachary Jensen
