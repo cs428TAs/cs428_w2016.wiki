@@ -7,7 +7,7 @@
 ## Proposed Projects
 1. (7) [[Smart Rock Climbing]]
 2. (0) [[Register-BYU]]
-3. (2) [[K-12 Classroom Engagement Platform]]
+3. (3) [[K-12 Classroom Engagement Platform]]
 4. (16) [[Unity Game: Platformer with Layers]]
 5. (5) [[Ponderize App]]
 6. (1) [[Content Recommendation Engine]]
@@ -28,7 +28,7 @@
 21. (1) [[MongoFiddle]]
 22. (6) [[Jumping Jerry (Unity Game)]]
 23. (5) [[Easy Party Game Platform]]
-24. (4) [[Missionary RPG]]
+24. (5) [[Missionary RPG]]
 25. (1) [[Community Library]]
 26. (3) [[Phone Authentication App]]
 27. (11) [[Neighborhood Tool Shed]]
