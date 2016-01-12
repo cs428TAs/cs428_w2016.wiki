@@ -61,6 +61,6 @@ Without a doubt, this is a technology that has serious potential. It's usability
 ## Why do we need **you**?
 Let's face it, you've been around the ~~byte~~ block a time or two, you're a powerhouse developer/leader. You want a real technical challenge, something that isn't just the next CS340 project. Admittedly, iOS is my specialty, but beyond that I need to rely on you. Put your name at the TOP, let's make this happen.
 
-^^ NAME @ TOP ^^
+[^^ NAME @ TOP ^^](https://github.com/cs428TAs/cs428_w2016/wiki/**-Indoor-Location-Services-**----Late-To-The-Party)
 
 EMAIL ME WITH IDEAS & QUESTIONS: Kyle Pontius - kbpontius@gmail.com
