@@ -24,3 +24,4 @@ Simply put: We take the board game "Ticket to Ride" and make it a digital multip
 * [Andrew Wheeler](https://github.com/awheeler294)
 * Michael Call
 * Zachary Johnson
+* Sam Warnick
