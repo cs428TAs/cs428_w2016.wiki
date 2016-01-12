@@ -35,3 +35,4 @@ It's an interesting concept that could potentially break out beyond the class.
 * Kevin Reece
 * Jacob Holloway
 * Curtis Wigington
+* Spencer Krieger
