@@ -58,3 +58,4 @@ Something like this:
 * [Andrew Wheeler](https://github.com/awheeler294)
 * [James Larsen](https://github.com/phobos2390)
 * [Jameson Saunders](https://github.com/MrDrProfX)
+* [Nick Clawson](https://github.com/NickClawson93)
