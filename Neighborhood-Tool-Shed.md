@@ -38,3 +38,4 @@ This project is very flexible. It could be as simple as getting a community toge
 * Garrett Cox
 * Zachary Johnson
 * Adrian Foong
+* Garrett Hartley
