@@ -45,6 +45,7 @@ Something like this:
 * [Chris Prestwich](https://github.com/capchu)
 * [David Taylor](https://github.com/longlostbro)
 * [Ethan Neal](https://github.com/ethanln)
+* [Dantley Rogers] (https://github.com/ckbzo)
 * [Danny North](https://github.com/dnorth)
 * [Tanner Madsen](https://github.com/tanmad21)
 * [Luke Dickinson](https://github.com/lukeadickinson)
