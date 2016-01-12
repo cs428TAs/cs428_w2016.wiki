@@ -28,7 +28,7 @@ EMAIL WITH MORE IDEAS & QUESTIONS: Kyle Pontius - kbpontius@gmail.com
 
 # Have you ever tried to...
 * Find a friend at a basketball game?
-* Find a classroom on the first day?
+* Find a classroom on the first day? (Think hard, it may have been a while for you)
 * Find those game-day Oreo's at the store in a mad rush for kickoff?
 
 All these, and many more scenarios, are problems we all see frequently ~~(especially the Oreo's)~~. What if there were something more precise than GPS indoors and not as cumbersome as bluetooth beacons? What if we could leverage this accuracy to help people find who or what they're looking for in a minute or less? What if companies could send up-to-the-second ads to customers in a given part of the store? What if we didn't have to run through sixteen aisles to find the Oreo's?? (read: Oreo Search == O(1) vs O(n)) 
