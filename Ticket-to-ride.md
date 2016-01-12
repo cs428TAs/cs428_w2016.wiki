@@ -25,3 +25,4 @@ Simply put: We take the board game "Ticket to Ride" and make it a digital multip
 * Michael Call
 * Zachary Johnson
 * Sam Warnick
+* Curtis Wigington
