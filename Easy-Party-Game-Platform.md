@@ -58,3 +58,5 @@ Aaron Monson
 [Steven Carroll] (https://github.com/StevenC4)
 
 Jared Crystal
+
+Tyler Davis
