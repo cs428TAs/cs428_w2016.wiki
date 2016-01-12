@@ -2,7 +2,7 @@ A mobile app which shows a list of suggested sites based on your location. Think
 
 The idea is basically a crowdsourced database of links and locations. Anyone can add a link they think is useful for a specific location. There will be a way to flag spam, as well as star especially useful links.
 
-Each entry in the database consists of url, location, radius, and possibly duration (for limited events). Android and iOS would be the primarily platforms and we could add more if time permits.
+Each entry in the database consists of url, location, radius, and possibly duration (for limited events). Android and iOS will be the primarily platforms and we could add more if time permits.
 
 ## Example Uses:
 * pulling up train/bus schedule
