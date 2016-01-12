@@ -44,12 +44,12 @@ This is an awesome premise that has a lot of potential to be improved upon. Any 
 
 ## Interested Persons
 1. [Sean Lane](https://github.com/seanlane)
-[Tommy Jensen](https://github.com/Aitocir)
-[Ethan Neal](https://github.com/ethanln)
-[Blaine McGary]
-Aaron Monson
-[Andrew Wheeler](https://github.com/awheeler294)
-[Steven Carroll] (https://github.com/StevenC4)
-Jared Crystal
-Tyler Davis
-Bentz Edwards
+* [Tommy Jensen](https://github.com/Aitocir)
+* [Ethan Neal](https://github.com/ethanln)
+* [Blaine McGary]
+* Aaron Monson
+* [Andrew Wheeler](https://github.com/awheeler294)
+* [Steven Carroll] (https://github.com/StevenC4)
+* Jared Crystal
+* Tyler Davis
+* Bentz Edwards
