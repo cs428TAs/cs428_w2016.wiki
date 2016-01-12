@@ -34,7 +34,7 @@ My dream is to reach out to a larger audience and create a community of players.
 
 ## List of Interested People
 
-1 Nathan Davis
+1. Nathan Davis
 * James Petmecky
 * Tommy Jensen
 * [Tyson Decker](https://github.com/tdecker91)  
