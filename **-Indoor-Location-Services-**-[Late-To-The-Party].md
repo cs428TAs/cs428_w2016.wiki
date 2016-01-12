@@ -50,7 +50,7 @@ With this idea, opportunity is proportional to the number of great team members!
 * Server-side API's for enabling device communication
 * Fast & scalable databases for storing and delivering user information/communications
 
-### 3rd Level: Advertising Platform (7 - 10 devs & leaders)
+### 3rd Level: Advertising Platform (8 - 12 devs & leaders)
 * Enable stores & businesses to advertise to those w/ high purchasing probability.
 * _Smarter_ databases for handling an a powerful advertising platform
 * Help stores analyze user product preferences (movement patterns inside the store)
