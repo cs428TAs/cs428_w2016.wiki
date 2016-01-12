@@ -34,3 +34,4 @@ It's an interesting concept that could potentially break out beyond the class.
 * Zachary Johnson
 * Kevin Reece
 * Jacob Holloway
+* Curtis Wigington
