@@ -60,3 +60,4 @@ Something like this:
 * [James Larsen](https://github.com/phobos2390)
 * [Jameson Saunders](https://github.com/MrDrProfX)
 * [Nick Clawson](https://github.com/NickClawson93)
+* [JanPaul Bergeson](https://github.com/japhib)
