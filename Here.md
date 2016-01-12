@@ -16,3 +16,4 @@ Each entry in the database consists of url, location, radius, and possibly durat
 
 1. [Thomas Hansen](https://github.com/thomas4019)
 * Andrew Wallace
+* Jared Neil
