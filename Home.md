@@ -5,7 +5,7 @@
 1. ???
 
 ## Proposed Projects
-1. (10) [[Smart Rock Climbing]]
+1. (11) [[Smart Rock Climbing]]
 2. (0) [[Register-BYU]]
 3. (2) [[K-12 Classroom Engagement Platform]]
 4. (22) [[Unity Game: Platformer with Layers]]
@@ -27,7 +27,7 @@
 20. (7) [[Smash Bros styled game]]
 21. (1) [[MongoFiddle]]
 22. (9) [[Jumping Jerry (Unity Game)]]
-23. (10) [[Easy Party Game Platform]]
+23. (11) [[Easy Party Game Platform]]
 24. (5) [[Missionary RPG]]
 25. (3) [[Community Library]]
 26. (5) [[Phone Authentication App]]
@@ -36,7 +36,7 @@
 29. (0) [[Attack on Titan phone game]]
 30. (6) [[** Indoor Location Services **]]
 31. (1) [[Spoiler Protection Filter]]
-32. (2) [[Here]]
+32. (3) [[Here]]
 33. (6) [[Attorney Search Engine]]
 34. (4) [[Air Refugee]]
 35. (2) [[Humanitarians United]]
