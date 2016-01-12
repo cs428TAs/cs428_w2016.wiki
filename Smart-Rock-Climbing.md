@@ -30,3 +30,4 @@ This team would have room for many people with varied interests. And perhaps bes
 - [Sean Lane](https://github.com)
 - Jordan Millard
 - Joey Nelson
+- Ray Nelson
