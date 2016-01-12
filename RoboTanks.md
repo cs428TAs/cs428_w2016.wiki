@@ -42,3 +42,4 @@ My dream is to reach out to a larger audience and create a community of players.
 * Steve Pulsipher
 * Bentz Edwards
 * [JanPaul Bergeson](https://github.com/japhib)
+* [Garrett Hartley](https://github.com/GarrettHartley)
