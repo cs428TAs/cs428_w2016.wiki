@@ -16,7 +16,7 @@
 9. (6) [[Whiteboard to Cloud]]
 10. (10) [[The Ghost App]]
 11. (1) [[Team-Balancer]]
-12. (14) [[BYU Homework Notifier]]
+12. (17) [[BYU Homework Notifier]]
 13. (19) [[Digital Wait Staff]]
 14. (1) [[Red November]]
 15. (3) [[Translation and Analytical Writing Tool]]
