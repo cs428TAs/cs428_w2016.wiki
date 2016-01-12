@@ -36,7 +36,7 @@
 29. (0) [[Attack on Titan phone game]]
 30. (5) [[** Indoor Location Services **]]
 31. (1) [[Spoiler Protection Filter]]
-32. (1) [[Here]]
+32. (2) [[Here]]
 33. (5) [[Attorney Search Engine]]
 34. (4) [[Air Refugee]]
 35. (0) [[Humanitarians United]]
