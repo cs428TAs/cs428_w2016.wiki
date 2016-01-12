@@ -56,3 +56,5 @@ Aaron Monson
 [Andrew Wheeler](https://github.com/awheeler294)
 
 [Steven Carroll] (https://github.com/StevenC4)
+
+Jared Crystal
