@@ -17,5 +17,5 @@ This is a great opportunity to help solve a growing global problem.
 Please add your name to the list if you would like to contribute to solving a global problem.
 ##Interested Individuals
 1. Garrett Cox
-
+2. Joshua Katuka
  
