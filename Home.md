@@ -39,6 +39,6 @@
 32. (2) [[Here]]
 33. (5) [[Attorney Search Engine]]
 34. (4) [[Air Refugee]]
-35. (0) [[Humanitarians United]]
-36. (0) [[Dating App]]
+35. (2) [[Humanitarians United]]
+36. (2) [[Dating App]]
 37. (# of interested individuals) Idea Name linked to page describing idea
