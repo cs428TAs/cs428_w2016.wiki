@@ -8,3 +8,4 @@ Be part of a team to create a Smash style game for web, android, and iOs. Some o
 * Jeffrey Bacon
 * Kenneth George
 * JanPaul Bergeson
+* Wyatt Earnshaw
