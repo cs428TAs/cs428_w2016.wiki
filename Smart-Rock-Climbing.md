@@ -21,11 +21,11 @@ This project would be an awesome opportunity for anyone interested in:
 This team would have room for many people with varied interests. And perhaps best of all, the project would solve a real problem and be the basis of a potential business. So put your name below!
 
 ### Interested Individuals
-1 Kevin Reece
-1 Zack Porter
-1 Tanner Madsen
-1 Jane Ostergar
-1 Huy Pham
+1. Kevin Reece
+1. Zack Porter
+1. Tanner Madsen
+1. Jane Ostergar
+1. Huy Pham
 - Jeffrey Young  
 - [Sean Lane](https://github.com)
 - Jordan Millard
