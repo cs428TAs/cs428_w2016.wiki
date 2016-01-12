@@ -2,6 +2,7 @@
 # Interested Individuals
 * Kyle Pontius
 * Kevin Reece
+* Joseph Gremlich
 
 ***
 ***
