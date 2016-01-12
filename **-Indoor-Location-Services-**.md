@@ -11,6 +11,7 @@ Indoor location services will:
 * Help people find people (in stadiums/arenas/venues/etc...)
 * Navigate people through large buildings (like hospitals/campus buildings/etc...)
 * Provide instant advertising to customers in-store (commercializability == $$$)
+* Be a real technical challenge!
 
 We need professional-grade software for:
 * Databases
