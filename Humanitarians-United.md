@@ -1,4 +1,5 @@
-The # premise is simple: create a service to crowdfund humanitarian projects
+# Premise
+The premise is simple: create a service to crowdfund humanitarian projects
 
 Crowdfunding has become increasingly popular in recent years, as well as extremely successful.
 Humanitarian projects are also growing in frequency and scope.
@@ -9,13 +10,16 @@ The basic idea is to create a web service, but this can be expanded to include a
 
 We will need a special focus on security, due to the fact that people will be sending sensitive information across the internet
 
-Here is some # fancy lingo that describes the tech of the project:
+# Technologies
+Here is some fancy lingo that describes the tech of the project:
 
 bootstrap
 angular-js
 node.js
 mongoDB
-java
+java?
+Swift?
+other?
 
 # Interested Individuals
 * Ian Davies
