@@ -16,7 +16,8 @@ We need professional-grade software for:
 * API Web Servers
 * iOS & Android
 * Web Pages
-* Oreo's Provided
+
+`// Oreo's will be provided :D `
 
 EMAIL WITH MORE IDEAS & QUESTIONS: Kyle Pontius - kbpontius@gmail.com
 
