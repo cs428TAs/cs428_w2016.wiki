@@ -43,22 +43,13 @@ There are a whole lot of other solutions and features that could be added. Feel 
 This is an awesome premise that has a lot of potential to be improved upon. Any family gathering can be enlightened, any FHE can be made awesome, no more boring nights with the group of friends trying to figure out what to do. Spin up a game room, have everyone grab a phone, tablet, or computer, and game on.
 
 ## Interested Persons
-[Sean Lane](https://github.com/seanlane)
-
+1. [Sean Lane](https://github.com/seanlane)
 [Tommy Jensen](https://github.com/Aitocir)
-
 [Ethan Neal](https://github.com/ethanln)
-
 [Blaine McGary]
-
 Aaron Monson
-
 [Andrew Wheeler](https://github.com/awheeler294)
-
 [Steven Carroll] (https://github.com/StevenC4)
-
 Jared Crystal
-
 Tyler Davis
-
 Bentz Edwards
