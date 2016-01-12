@@ -14,5 +14,5 @@ Each entry in the database consists of url, location, radius, and possibly durat
 
 ## Interested Individuals
 
-* [Thomas Hansen](https://github.com/thomas4019)
+1. [Thomas Hansen](https://github.com/thomas4019)
 * Andrew Wallace
