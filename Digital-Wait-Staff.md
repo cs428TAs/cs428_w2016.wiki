@@ -18,7 +18,7 @@ The idea for the class would to build the web portal for the restaurant.  We wou
 It's an interesting concept that could potentially break out beyond the class.
 
 ##Interested Individuals
-* Thomas Tingey
+1. Thomas Tingey
 * Zack Porter
 * Jacob Glad
 * Davis Hyer
