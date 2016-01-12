@@ -40,7 +40,7 @@ A company named [Indoor Atlas](https://www.indooratlas.com/) has created an incr
 ## How many people do we need?
 With this idea, opportunity is proportional to the number of great team members! It's easy to see how this location technology could be used to find a room in a hospital, but there's clear potential here for **_socializing_** the app, connecting friends/family, or even creating an advertising platform for shoppers and their stores. That means we need:
 
-### 1st Level: Basic indoor location, find lost devices (1 - 4 devs & leaders)
+### 1st Level: Basic indoor location & maps (1 - 4 devs & leaders)
 * Basic iOS App
 * Basic Android App
 
