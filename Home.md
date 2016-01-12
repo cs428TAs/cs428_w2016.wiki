@@ -34,7 +34,7 @@
 27. (11) [[Neighborhood Tool Shed]]
 28. (1) [[Rail Baron (Board Game to convert to computer game)]]
 29. (0) [[Attack on Titan phone game]]
-30. (2) [[** Indoor Location Services **]]
+30. (3) [[** Indoor Location Services **]]
 31. (1) [[Spoiler Protection Filter]]
 32. (1) [[Here]]
 33. (# of interested individuals) Idea Name linked to page describing idea
