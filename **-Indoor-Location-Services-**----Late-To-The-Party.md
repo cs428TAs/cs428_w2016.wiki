@@ -6,6 +6,7 @@
 
 ##TL;DR
 - There will be Oreo's.
+
 Indoor location services take over where GPS just can't go. 
 
 Indoor location services will:
