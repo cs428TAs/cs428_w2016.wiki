@@ -20,3 +20,4 @@ We will working with a local attorney who is interested in the project. As such,
 * Jared Crystal
 * Scott Hampton
 * Ray Nelson
+* Josh Mathias
