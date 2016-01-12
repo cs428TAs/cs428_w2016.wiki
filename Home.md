@@ -7,7 +7,7 @@
 ## Proposed Projects
 1. (10) [[Smart Rock Climbing]]
 2. (0) [[Register-BYU]]
-3. (3) [[K-12 Classroom Engagement Platform]]
+3. (2) [[K-12 Classroom Engagement Platform]]
 4. (22) [[Unity Game: Platformer with Layers]]
 5. (6) [[Ponderize App]]
 6. (1) [[Content Recommendation Engine]]
@@ -34,7 +34,7 @@
 27. (16) [[Neighborhood Tool Shed]]
 28. (1) [[Rail Baron (Board Game to convert to computer game)]]
 29. (0) [[Attack on Titan phone game]]
-30. (5) [[** Indoor Location Services **]]
+30. (6) [[** Indoor Location Services **]]
 31. (1) [[Spoiler Protection Filter]]
 32. (2) [[Here]]
 33. (6) [[Attorney Search Engine]]
