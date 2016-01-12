@@ -5,3 +5,5 @@ The game is based off ideas from the show "Attack on Titan" (things can be chang
 ![AoT image](http://media.moddb.com/images/games/1/29/28381/AttackOnTitan.jpg)
 
 I imagine using a game engine such as Unity/Unreal, but I haven't had experience using a game engine or doing graphics, especially 3D graphics.
+
+Interested Individuals
