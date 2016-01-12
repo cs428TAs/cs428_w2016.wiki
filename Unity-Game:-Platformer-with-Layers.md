@@ -41,7 +41,7 @@ Something like this:
 
 ## Interested Individuals
 
-* [Dan Minert](https://github.com/Danation)
+1. [Dan Minert](https://github.com/Danation)
 * [Chris Prestwich](https://github.com/capchu)
 * [David Taylor](https://github.com/longlostbro)
 * [Ethan Neal](https://github.com/ethanln)
