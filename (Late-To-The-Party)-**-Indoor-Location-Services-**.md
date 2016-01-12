@@ -1,6 +1,4 @@
 
-** PLEASE DON'T FORGET TO UPDATE THE PROJECT PERSON COUNT WHEN SIGNING UP **
-
 # Interested Individuals
 * Kyle Pontius
 
