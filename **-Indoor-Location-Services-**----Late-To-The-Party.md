@@ -9,7 +9,7 @@
 
 ###Indoor location services take over where GPS just can't go. 
 Indoor location services will:
-* Help people find people (like stadiums/arenas/etc...)
+* Help people find people (in stadiums/arenas/venues/etc...)
 * Navigate people through large buildings (like hospitals/campus buildings/etc...)
 * Provide instant advertising to customers in-store (commercializability == $$$)
 
