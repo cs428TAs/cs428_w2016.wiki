@@ -28,3 +28,4 @@ I have always really enjoyed education and think it is an important problem to s
 ##Interested Individuals
 * Caleb Tonkinson
 * Jacob Glad
+* Jansen McQuivey
