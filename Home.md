@@ -35,4 +35,5 @@
 28. (1) [[Rail Baron (Board Game to convert to computer game)]]
 29. (0) [[Attack on Titan phone game]]
 30. (1) [[** Indoor Location Services **]]
-31. (# of interested individuals) Idea Name linked to page describing idea
+31. (1) [[Spoiler Protection Filter]]
+32. (# of interested individuals) Idea Name linked to page describing idea
