@@ -42,9 +42,9 @@ Something like this:
 ## Interested Individuals
 
 1 [Dan Minert](https://github.com/Danation)
-1 [Chris Prestwich](https://github.com/capchu)
-1 [David Taylor](https://github.com/longlostbro)
-1 [Ethan Neal](https://github.com/ethanln)
+2 [Chris Prestwich](https://github.com/capchu)
+3 [David Taylor](https://github.com/longlostbro)
+4 [Ethan Neal](https://github.com/ethanln)
 1 [Dantley Rogers] (https://github.com/ckbzo)
 1 [Danny North](https://github.com/dnorth)
 1 [Tanner Madsen](https://github.com/tanmad21)
