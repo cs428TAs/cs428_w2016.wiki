@@ -5,7 +5,7 @@
 1. ???
 
 ## Proposed Projects
-1. (7) [[Smart Rock Climbing]]
+1. (8) [[Smart Rock Climbing]]
 2. (0) [[Register-BYU]]
 3. (3) [[K-12 Classroom Engagement Platform]]
 4. (19) [[Unity Game: Platformer with Layers]]
