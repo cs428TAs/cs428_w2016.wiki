@@ -6,9 +6,11 @@ Each entry in the database consists of url, location, radius, and possibly durat
 
 ## Example Uses:
 * pulling up train/bus schedule
-* wikipedia pages about important sites nearby (for tourists)
-* ward/neighboorhood pages
+* ward/neighborhood pages
+* wikipedia pages about important sites (when traveling)
+* business/restaurants
 * registration forms for events
+
 
 ## Interested Individuals
 
