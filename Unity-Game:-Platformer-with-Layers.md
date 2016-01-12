@@ -61,3 +61,4 @@ Something like this:
 * [Jameson Saunders](https://github.com/MrDrProfX)
 * [Nick Clawson](https://github.com/NickClawson93)
 * [JanPaul Bergeson](https://github.com/japhib)
+* [Wyatt Earnshaw](https://github.com/bigdub)
