@@ -36,4 +36,5 @@
 29. (0) [[Attack on Titan phone game]]
 30. (1) [[** Indoor Location Services **]]
 31. (1) [[Spoiler Protection Filter]]
-32. (# of interested individuals) Idea Name linked to page describing idea
+32. (1) [[Here]]
+33. (# of interested individuals) Idea Name linked to page describing idea
