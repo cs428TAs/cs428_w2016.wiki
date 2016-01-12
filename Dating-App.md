@@ -22,5 +22,5 @@ The general UX will be as follows:
 ## Technology
 Start with a mobile friendly web application, or possibly an iPhone/Android app.
 
-## Interested Individuals
-*Zachary Jensen
+### Interested Individuals
+1. Zachary Jensen
