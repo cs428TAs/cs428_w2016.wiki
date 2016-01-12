@@ -13,7 +13,7 @@ The general UX will be as follows:
 
 5. User will no longer be able to request other dates until their current date has past. User is now able to message "Sally" through the app.
 
-6. Date occurs. User goes out with Sally at the suggested time. Sally is insaned.
+6. Date occurs. User goes out with Sally at the suggested time. Sally is insane, and the date goes terribly.
 
 7. User logs in to application, and is prompted to review the date with Sally. The review process is not simply superficial, but rather allows us to ensure Sally is not using the app for nefarious purposes.
 
@@ -24,3 +24,4 @@ Start with a mobile friendly web application, or possibly an iPhone/Android app.
 
 ### Interested Individuals
 1. Zachary Jensen
+2. Trevor Martin
