@@ -40,6 +40,8 @@ Enter indoor location services.
 ## Where does indoor location come from?
 A company named [Indoor Atlas](https://www.indooratlas.com/) has created an incredible technology that uses magnetic fields in buildings to map the user's location down to less than a few feet. ([Click For Video](https://vimeo.com/107898476))
 
+[^^ NAME @ TOP ^^](https://github.com/cs428TAs/cs428_w2016/wiki/**-Indoor-Location-Services-**)
+
 ## How many people do we need?
 With this idea, opportunity is proportional to the number of great team members! It's easy to see how this location technology could be used to find a room in a hospital, but there's clear potential here for **_socializing_** the app, connecting friends/family, or even creating an advertising platform for shoppers and their stores. That means we need:
 
@@ -62,6 +64,8 @@ With this idea, opportunity is proportional to the number of great team members!
 With all this technological prowess, we need real leaders who can step up and enable professional-level development. Is this you? Good, we need you too.
 
 **_>> The possibilities are endless! <<_**
+
+[^^ NAME @ TOP ^^](https://github.com/cs428TAs/cs428_w2016/wiki/**-Indoor-Location-Services-**)
 
 ## After BYU:
 Without a doubt, this is a technology that has serious potential. It's usability in the field is relatively new, so big companies are jumping on board quickly. Seriously, anyone in the iBeacon (Apple's Bluetooth Beacon) space can tell you things are moving quickly. If this app proves as viable and useful as the prospects appear, this will undoubtedly have potential to continue on. If this occurs, we'll take due time to review the interest of team members of have participated and the opportunities available in moving forward. While the project's Intellectual Property Rights remain with me, this cannot get off the ground or function in any way without top-notch developers/leaders like you.
