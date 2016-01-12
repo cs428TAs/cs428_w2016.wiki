@@ -21,7 +21,7 @@ We need professional-grade software for:
 
 `// Oreo's will be provided :D `
 
-**^^ NAME @ TOP ^^**
+[^^ NAME @ TOP ^^](https://github.com/cs428TAs/cs428_w2016/wiki/**-Indoor-Location-Services-**)
 
 EMAIL WITH MORE IDEAS & QUESTIONS: Kyle Pontius - kbpontius@gmail.com
 
