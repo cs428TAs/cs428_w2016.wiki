@@ -1,4 +1,4 @@
-A mobile app which shows a list of suggested sites based on your location. Think of the times when you pull out your phone to lookup some webpage, when it was really obvious what webpage you probably wanted based on your location.
+A mobile app which shows a list of useful sites based on your location. Think of the times when you pull out your phone to lookup some webpage, when it was really obvious what webpage you probably wanted based on your location.
 
 The idea is basically a crowdsourced database of links and locations. Anyone can add a link they think is useful for a specific location. There will be a way to flag spam, as well as star especially useful links.
 
