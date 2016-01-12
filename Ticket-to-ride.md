@@ -8,6 +8,7 @@ Simply put: We take the board game "Ticket to Ride" and make it a digital multip
 * Ray Nelson
 * Zachary Jensen
 * David Taylor
+* Dantley Rogers
 * Kenneth George
 * Drew Harker
 * Joey Nelson
