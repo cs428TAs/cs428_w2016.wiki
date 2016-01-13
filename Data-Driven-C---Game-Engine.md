@@ -16,3 +16,4 @@
  * [Jordan Taylor](https://github.com/JTensai)
  * [Wyatt Earnshaw](https://github.com/BigDub)
  * [Jansen McQuivey](https://github.com/jansenmcq)
+ * [Kristopher Miles](https://github.com/kristopher-miles)
