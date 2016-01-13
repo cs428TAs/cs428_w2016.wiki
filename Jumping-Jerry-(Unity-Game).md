@@ -31,14 +31,14 @@ HA Legends will retain all ownership of the app. The app will be released for fr
 If we decide to continue this project after CS 428 HA Legends may offer contracts for developers which would include a percentage of the profits made on additional premium content.
 
 ## **Interested Individuals**
-* James Petmecky
-* Thomas Jensen
-* Huy Pham
-* Nathan Davis
-* Tyler Hawkins  
-* [Sean Lane](https://github.com/seanlane)
-* Eric Seaman 
-* Jameson Saunders
-* Bentz Edwards
-* [Kristopher Miles](https://github.com/kristopher-miles)
-* Ellery Davila
+1. James Petmecky
+1. Thomas Jensen
+1. Huy Pham
+1. Nathan Davis
+1. Tyler Hawkins  
+1. [Sean Lane](https://github.com/seanlane)
+1. Eric Seaman 
+1. Jameson Saunders
+1. Bentz Edwards
+1. [Kristopher Miles](https://github.com/kristopher-miles)
+1. Ellery Davila
