@@ -12,7 +12,7 @@
 5. (8) [[Ponderize App]]
 6. (2) [[Content Recommendation Engine]]
 7. (4) [[Seadlng]]
-8. (30) [[Ticket to Ride]]
+8. (29) [[Ticket to Ride]]
 9. (5) [[Whiteboard to Cloud]]
 10. (15) [[The Ghost App]]
 12. (20) [[BYU Homework Notifier]]
