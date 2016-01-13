@@ -14,7 +14,7 @@
 8. (30) [[Ticket to Ride]]
 9. (5) [[Whiteboard to Cloud]]
 10. (16) [[The Ghost App]]
-12. (21) [[BYU Homework Notifier]]
+12. (23) [[BYU Homework Notifier]]
 13. (29) [[Digital Wait Staff]]
 14. (1) [[Red November]]
 15. (4) [[Tool to Write]]
