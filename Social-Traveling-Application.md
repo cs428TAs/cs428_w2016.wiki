@@ -8,7 +8,7 @@ We will start by building the application for Android but, as time allows, expan
 
 # Interested Individuals
 
-* Emily Morgan
+1. Emily Morgan
 * Bryce Frost
 * Jeff Burgin
 * Dan Booher
