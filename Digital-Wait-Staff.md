@@ -45,6 +45,5 @@ It's an interesting concept that could potentially break out beyond the class.
 * Elizabeth Ottinger
 * [Travis Grossen](https://github.com/tgrossen)
 * Madison Brooks
-* Caleb Tonkinson
 * Scott Hampton
 * Jeffrey Thompson (https://github.com/fudge22)
