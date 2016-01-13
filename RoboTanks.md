@@ -45,3 +45,4 @@ My dream is to reach out to a larger audience and create a community of players.
 * [Garrett Hartley](https://github.com/GarrettHartley)
 * Jonathan Kline
 * Andy Hansen
+* Michael Sharp
