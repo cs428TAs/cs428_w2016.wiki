@@ -39,11 +39,10 @@
 33. (6) [[Air Refugee]]
 34. (2) [[Humanitarians United]]
 35. (2) [[Dating App]]
-36. (0) [[Spinit - A Pebble Watchpp for Spinning Workouts]]
-37. (7) [[Receipt Parser and Finance Tracker]]
-38. (4) [Social Traveling Application](https://github.com/cs428TAs/cs428_w2016/wiki/Social-Traveling-Application)
-39. (2) [[Pandemic (Board Game) Dynamic App]]
-40. (2) [["GeoProfile" Social networking app]]
-41. (5) [[BYU Housing App]]
-42. (1) [Page scanning/digitizing app](https://github.com/cs428TAs/cs428_w2016/wiki/Page-scanning-digitizing-app.)
-43. (# of interested individuals) Name of project linked to description
+36. (7) [[Receipt Parser and Finance Tracker]]
+37. (4) [Social Traveling Application](https://github.com/cs428TAs/cs428_w2016/wiki/Social-Traveling-Application)
+38. (2) [[Pandemic (Board Game) Dynamic App]]
+39. (2) [["GeoProfile" Social networking app]]
+40. (5) [[BYU Housing App]]
+41. (1) [Page scanning/digitizing app](https://github.com/cs428TAs/cs428_w2016/wiki/Page-scanning-digitizing-app.)
+42. (# of interested individuals) Name of project linked to description
