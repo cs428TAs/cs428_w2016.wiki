@@ -30,7 +30,6 @@ The Church hosts an annual game-making competition that we could enter using thi
 ## Those who are on the path that rocks
 * Justin Liu
 * David Taylor
-* [Trent Hyer](https://github.com/thyer)
 * [Christopher Ward](https://github.com/cward5)
 * Jansen McQuivey
 * Michael Sharp
