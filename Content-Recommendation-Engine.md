@@ -22,5 +22,5 @@ An EC2 instance is currently running the server code. An endpoint is available [
 * Anyone who likes scraping webpages
 
 ##Interested Individuals
-* Trent Hyer
+1. Trent Hyer
 * Jordan Taylor
