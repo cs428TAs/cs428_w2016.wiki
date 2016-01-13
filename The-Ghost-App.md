@@ -48,3 +48,4 @@ The plan is to release this app to the Apple App Store and the Google Play Store
 * [Andrew Wheeler](https://github.com/awheeler294)
 * Michael Call
 * Sam Warnick
+* Dane Bartholomew
