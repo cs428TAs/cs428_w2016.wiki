@@ -14,3 +14,4 @@ Of course, if we discover a feature that we believe would be helpful and we have
 * Emily Morgan
 * Dan Booher
 * Nathan Wohlgemuth
+* Michael Sharp
