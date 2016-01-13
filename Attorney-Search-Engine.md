@@ -15,7 +15,7 @@ We will probably be using Python as our backend. The frontend will use some CSS 
 We will working with a local attorney who is interested in the project. As such, we will not own any of the intellectual property associated with this project.
 
 ### Interested Individuals
-* Curtis Wigington
+1. Curtis Wigington
 * Ken Reese
 * Jared Crystal
 * Scott Hampton
