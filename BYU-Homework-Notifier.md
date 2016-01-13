@@ -57,3 +57,4 @@ The plan is to release this game to the Apple App Store and the Google Play Stor
 * Elizabeth Ottinger
 * Dane Bartholomew
 * Madison Brooks
+* Nathan Tylka
