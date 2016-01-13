@@ -34,14 +34,13 @@
 28. (1) [[Rail Baron (Board Game to convert to computer game)]]
 29. (0) [[Attack on Titan phone game]]
 30. (9) [[** Indoor Location Services **]]
-31. (1) [[Spoiler Protection Filter]]
-32. (3) [[Here]]
-33. (7) [[Attorney Search Engine]]
-34. (3) [[Air Refugee]]
-35. (2) [[Humanitarians United]]
-36. (2) [[Dating App]]
-37. (0) [[Spinit - A Pebble Watchpp for Spinning Workouts]]
-38. (5) [[Receipt Parser and Finance Tracker]]
-39. (4) [Social Traveling Application](https://github.com/cs428TAs/cs428_w2016/wiki/Social-Traveling-Application)
-40. (2) [[Pandemic (Board Game) Dynamic App]]
-41. (# of interested individuals) Name of project linked to description
+31. (3) [[Here]]
+32. (7) [[Attorney Search Engine]]
+33. (3) [[Air Refugee]]
+34. (2) [[Humanitarians United]]
+35. (2) [[Dating App]]
+36. (0) [[Spinit - A Pebble Watchpp for Spinning Workouts]]
+37. (5) [[Receipt Parser and Finance Tracker]]
+38. (4) [Social Traveling Application](https://github.com/cs428TAs/cs428_w2016/wiki/Social-Traveling-Application)
+39. (2) [[Pandemic (Board Game) Dynamic App]]
+40. (# of interested individuals) Name of project linked to description
