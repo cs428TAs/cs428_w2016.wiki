@@ -50,7 +50,6 @@ I also have experience in live multiplayer games on mobile. The current version 
 1. [Tyson Decker](https://github.com/tdecker91)
 1. [Chris Prestwich](https://github.com/capchu)
 1. [Jeffrey Young](https://github.com/jeffreyyoung)
-1. [Daniel Espinosa](https://github.com/belteshazzar543)
 1. [Dan Minert](https://github.com/Danation)
 1. [Justin Liu](https://github.com/liukaichi)
 1. Steve Pulsipher
