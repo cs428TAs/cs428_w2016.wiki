@@ -44,4 +44,5 @@
 38. (4) [Social Traveling Application](https://github.com/cs428TAs/cs428_w2016/wiki/Social-Traveling-Application)
 39. (2) [[Pandemic (Board Game) Dynamic App]]
 40. (2) [["GeoProfile" Social networking app]]
-41. (# of interested individuals) Name of project linked to description
+41. (1) [[BYU Housing App]]
+42. (# of interested individuals) Name of project linked to description
