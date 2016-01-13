@@ -49,3 +49,4 @@ The plan is to release this app to the Apple App Store and the Google Play Store
 * Michael Call
 * Sam Warnick
 * Dane Bartholomew
+* Elizabeth Ottinger
