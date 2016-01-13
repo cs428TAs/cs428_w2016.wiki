@@ -55,3 +55,4 @@ The plan is to release this game to the Apple App Store and the Google Play Stor
 * [Justin Liu](https://github.com/liukaichi)
 * Adrian Foong
 * Elizabeth Ottinger
+* Dane Bartholomew
