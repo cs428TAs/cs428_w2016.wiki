@@ -66,3 +66,4 @@ Something like this:
 * [Aaron Sheffield](https://github.com/aaronms)
 * [Daniel Ribble](https://github.com/DrOnionMonkey)
 * [Matthew Shurtz](https://github.com/shurtzm)
+* [Nathan Tylka](https://github.com/darkflameofbero)
