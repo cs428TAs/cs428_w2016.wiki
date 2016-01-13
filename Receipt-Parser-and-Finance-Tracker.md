@@ -17,3 +17,5 @@ Of course, if we discover a feature that we believe would be helpful and we have
 * Michael Sharp
 * Matthew Shurtz
 * Levi Rodriguez
+* Kevin Johansen
+* Casey Bacon
