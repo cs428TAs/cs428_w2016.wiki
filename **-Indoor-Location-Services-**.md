@@ -28,7 +28,7 @@ We need professional-grade software for:
 * iOS & Android
 * Web Pages
 
-`// Oreo's will be provided :D `
+`// Oreo's will be provided (after launch) :D `
 
 [^^ NAME @ TOP ^^](https://github.com/cs428TAs/cs428_w2016/wiki/**-Indoor-Location-Services-**)
 
