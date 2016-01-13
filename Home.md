@@ -23,7 +23,7 @@
 17. (11) [[RoboTanks]]
 18. (3) [[Gift card/Store points exchange]]
 19. (13) [[Simple Multiplayer Mobile Minigames]]
-20. (6) [[Smash Bros styled game]]
+20. (5) [[Smash Bros styled game]]
 21. (2) [[MongoFiddle]]
 22. (9) [[Jumping Jerry (Unity Game)]]
 23. (18) [[Easy Party Game Platform]]
