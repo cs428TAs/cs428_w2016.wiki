@@ -50,3 +50,4 @@ My dream is to reach out to a larger audience and create a community of players.
 * Chad Barlow
 * Sean Miller
 * Ellery Davila
+* Jaryn Seidl
