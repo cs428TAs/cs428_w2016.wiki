@@ -44,3 +44,4 @@ My dream is to reach out to a larger audience and create a community of players.
 * [JanPaul Bergeson](https://github.com/japhib)
 * [Garrett Hartley](https://github.com/GarrettHartley)
 * Jonathan Kline
+* Andy Hansen
