@@ -32,4 +32,3 @@ Simply put: We take the board game "Ticket to Ride" and make it a digital multip
 * Andy Hansen
 * Madison Brooks
 * Paul Cloward
-* [Jeffrey Thompson](https://github.com/fudge22)
