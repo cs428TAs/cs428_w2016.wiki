@@ -34,4 +34,5 @@ The first year this was a project, it also went live. See some video's from past
 
 ### Interested Individuals
 * Jonathan Kline
+* Jordan Taylor
 * [put name here]
