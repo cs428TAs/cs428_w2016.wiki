@@ -13,7 +13,7 @@
 6. (1) [[Content Recommendation Engine]]
 7. (4) [[Seadlng]]
 8. (28) [[Ticket to Ride]]
-9. (6) [[Whiteboard to Cloud]]
+9. (5) [[Whiteboard to Cloud]]
 10. (14) [[The Ghost App]]
 12. (18) [[BYU Homework Notifier]]
 13. (24) [[Digital Wait Staff]]
