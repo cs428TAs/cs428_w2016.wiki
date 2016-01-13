@@ -16,5 +16,6 @@ This project would either be a responsive web app that works on mobile or a nati
 * chao wang
 * Jared Crystal
 * Ian Davies
+* Daniel Lee
 
 _Question: Will this build off of the BYU Open Source lab's version? https://github.com/byu-osl/bookout_
