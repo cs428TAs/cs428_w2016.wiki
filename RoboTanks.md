@@ -46,4 +46,4 @@ My dream is to reach out to a larger audience and create a community of players.
 * Jonathan Kline
 * Andy Hansen
 * Michael Sharp
-* Curtis Merrell
+* [Curtis Merrell] (https://github.com/csmerrell)
