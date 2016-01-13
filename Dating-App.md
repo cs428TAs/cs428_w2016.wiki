@@ -26,3 +26,4 @@ For the back-end, I'm planning on a node.js server running on an Amazon EC2 inst
 ### Interested Individuals
 1. Zachary Jensen
 2. Trevor Martin
+3. Trent Hyer
