@@ -42,4 +42,4 @@ This project is very flexible. It could be as simple as getting a community toge
 1. Jacob Holloway
 1. [Ethan Neal](https://github.com/ethanln)
 1. Dane Bartholomew
-1. Curt Merrell
+1. [Curt Merrell] (https://github.com/csmerrell)
