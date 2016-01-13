@@ -8,3 +8,4 @@ Be part of a team to create a Smash style game for web, android, and iOs. Some o
 * JanPaul Bergeson
 * [Wyatt Earnshaw](https://github.com/bigdub)
 * Chad Barlow
+* Micah Weatherhead
