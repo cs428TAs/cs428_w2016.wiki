@@ -6,6 +6,7 @@
 * Joseph Gremlich
 * Caleb Tonkinson
 * Jacob Glad
+* Connor Smith
 
 ***
 ***
