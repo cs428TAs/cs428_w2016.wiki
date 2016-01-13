@@ -2,7 +2,7 @@ This would be a continuation of a project started last semester in CS360. We sta
 
 We didn't like React.js as a framework for this project (it was required in 360 last semester). We would be rebuilding the existing app from the ground up using either Angular or Angular2. We would like to consider a new database framework as well.
 
-Monetization of the app will be attempted once a substantial product is ready. The team will decide from the beginning how project ownership will work after the class ends and how profits (if any) are distributed.
+Monetization of the app will be attempted once a substantial product is ready. The team will decide from the beginning how project ownership will work after the class ends and how profits would be distributed in the event any are made.
 
 A summation of the existing React.js app and our intended feature list is listed below. 
 
