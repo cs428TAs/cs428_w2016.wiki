@@ -33,6 +33,6 @@ The first year this was a project, it also went live. See some video's from past
 * 2015: [[https://youtu.be/mE9LeHeNwJU]]
 
 ### Interested Individuals
-* Jonathan Kline
+1. Jonathan Kline
 * Jordan Taylor
 * [put name here]
