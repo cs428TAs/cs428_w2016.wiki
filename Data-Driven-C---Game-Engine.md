@@ -11,7 +11,7 @@
 * Single Character possessed and movable in 3D world
 
 ### Supporters
- * [Joseph Gremlich](https://github.com/jgremlich)
+ 1. [Joseph Gremlich](https://github.com/jgremlich)
  * [Eric Seaman](https://github.com/seamane)
  * [Jordan Taylor](https://github.com/JTensai)
  * [Wyatt Earnshaw](https://github.com/BigDub)
