@@ -26,5 +26,5 @@ For the purposes of 428 I think we would focus on building a web based system th
 I have always really enjoyed education and think it is an important problem to solve. I would rather not work through the semester on something that has no real value. I want to work on something that could feasibly help people, provide value that doesn't exist and maybe become a product.
 
 ##Interested Individuals
-* Caleb Tonkinson
+1. Caleb Tonkinson
 * Jansen McQuivey
