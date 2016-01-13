@@ -42,4 +42,4 @@
 36. (2) [[Dating App]]
 37. (0) [[Spinit - A Pebble Watchpp for Spinning Workouts]]
 38. (5) [[Receipt Parser and Finance Tracker]]
-39. (# of interested individuals) Idea Name linked to page describing idea
+39. (4) [Social Traveling Application](https://github.com/cs428TAs/cs428_w2016/wiki/Social-Traveling-Application)
