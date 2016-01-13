@@ -47,7 +47,6 @@ The plan is to release this game to the Apple App Store and the Google Play Stor
 * Ethan Neal
 * Steve Pulsipher
 * Luke Dickinson
-* Huy Pham
 * [Tyson Decker](https://github.com/tdecker91)
 * [Chris Prestwich](https://github.com/capchu)
 * Michael Call
