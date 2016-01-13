@@ -43,4 +43,5 @@
 37. (0) [[Spinit - A Pebble Watchpp for Spinning Workouts]]
 38. (5) [[Receipt Parser and Finance Tracker]]
 39. (4) [Social Traveling Application](https://github.com/cs428TAs/cs428_w2016/wiki/Social-Traveling-Application)
-40. (# of interested individuals) Name of project linked to description
+40. (1) [[Pandemic (Board Game) Dynamic App]]
+41. (# of interested individuals) Name of project linked to description
