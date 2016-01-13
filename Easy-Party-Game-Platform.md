@@ -59,3 +59,4 @@ This is an awesome premise that has a lot of potential to be improved upon. Any 
 * James Petmecky
 * Levi Rodriguez
 * Dan Booher
+* Ellery Davila
