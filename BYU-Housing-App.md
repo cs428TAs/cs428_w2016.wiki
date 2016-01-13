@@ -43,3 +43,6 @@ This depends on the team. I'm imagining a web and iOS app initially with possibi
 4. Trent Hyer
 5. Daniel Espinosa
 6. Dan Booher
+7. Bryce Frost
+8. Emily Morgan
+9. Jeff Burgin
