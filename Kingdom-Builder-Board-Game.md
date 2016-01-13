@@ -7,4 +7,4 @@ This is a board game similar to ticket to ride, but where you have to build up a
 We would need to implement auto-generating of the map (pick 4 out of 12 boards) as well as picking the 3 point cards, each player's turn where they put down their 3 cities and play any of their special cards, and the overall scoring at the end of the game. We would also need to implement in game chatting, zooming, and any other necessary feature for the game.
 
 ### Interested Individuals
-* [Jeffrey Thompson](https://github.com/fudge22)
+1. [Jeffrey Thompson](https://github.com/fudge22)
