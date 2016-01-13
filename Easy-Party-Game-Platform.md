@@ -45,7 +45,6 @@ This is an awesome premise that has a lot of potential to be improved upon. Any 
 ## Interested Persons
 1. [Sean Lane](https://github.com/seanlane)
 * [Tommy Jensen](https://github.com/Aitocir)
-* [Ethan Neal](https://github.com/ethanln)
 * [Blaine McGary]
 * Aaron Monson
 * [Andrew Wheeler](https://github.com/awheeler294)
