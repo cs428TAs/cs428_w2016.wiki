@@ -24,7 +24,7 @@
 18. (3) [[Gift card/Store points exchange]]
 19. (13) [[Simple Multiplayer Mobile Minigames]]
 20. (6) [[Smash Bros styled game]]
-21. (2) [[MongoFiddle]]
+21. (1) [[MongoFiddle]]
 22. (10) [[Jumping Jerry (Unity Game)]]
 23. (16) [[Easy Party Game Platform]]
 24. (5) [[Missionary RPG]]
@@ -43,7 +43,7 @@
 37. (4) [Social Traveling Application](https://github.com/cs428TAs/cs428_w2016/wiki/Social-Traveling-Application)
 38. (4) [[Pandemic (Board Game) Dynamic App]]
 39. (2) [["GeoProfile" Social networking app]]
-40. (12) [[BYU Housing App]]
+40. (13) [[BYU Housing App]]
 41. (1) [Page scanning/digitizing app](https://github.com/cs428TAs/cs428_w2016/wiki/Page-scanning-digitizing-app.)
 42. (1) [[Kingdom Builder Board Game]]
 43. (# of interested individuals) Name of project linked to description
