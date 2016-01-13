@@ -47,3 +47,4 @@ It's an interesting concept that could potentially break out beyond the class.
 * Madison Brooks
 * Caleb Tonkinson
 * Scott Hampton
+* Jeffrey Thompson (https://github.com/fudge22)
