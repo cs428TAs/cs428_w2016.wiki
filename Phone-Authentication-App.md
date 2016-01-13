@@ -12,7 +12,7 @@ This is an idea to boost security and ease of login for a computer. The idea is 
 * Additional features if main part is completed could be to allow the phone to act as a remote for the computer to open certain apps (ex. Spotify/iTunes) and control them. 
 
 #Interested Individuals
-* Kenneth George
+1. Kenneth George
 * Blaine McGary
 * Drew Harker
 * Jameson Saunders
