@@ -55,3 +55,4 @@ This is an awesome premise that has a lot of potential to be improved upon. Any 
 * Jared Neil
 * [Jeff Burgin](https://github.com/jburgin)
 * Stephen Jensen
+* Emily Morgan
