@@ -42,3 +42,4 @@ If we decide to continue this project after CS 428 HA Legends may offer contract
 1. Bentz Edwards
 1. [Kristopher Miles](https://github.com/kristopher-miles)
 1. Ellery Davila
+1. Thomas Tingey
