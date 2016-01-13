@@ -1,4 +1,4 @@
-![](http://ecx.images-amazon.com/images/I/81AHb9wMLxL._SL1443_.jpg)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_vL5NbcGBnyKnjO55Cg6cR8o7sBS_IvTl3BYtBL9jGn_EU65v)
 
 This is a board game similar to ticket to ride, but where you have to build up a kingdom instead of a set of trains. The rules are very simple, yet the game changes every time you play (it is very customizeable). We will need to build the game server as well as Android and possibly an iOS client, as well as 
 
