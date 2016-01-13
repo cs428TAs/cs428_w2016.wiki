@@ -56,3 +56,4 @@ This is an awesome premise that has a lot of potential to be improved upon. Any 
 * Stephen Jensen
 * Emily Morgan
 * Aaron Sheffield
+* [Thomas Hansen](https://github.com/thomas4019)
