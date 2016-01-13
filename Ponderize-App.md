@@ -23,3 +23,4 @@ Elder Durrant gave a [talk](https://www.lds.org/general-conference/2015/10/my-he
 * Paul Soderquist
 * Steven Carroll
 * Nick Clawson
+* Nathan Tylka
