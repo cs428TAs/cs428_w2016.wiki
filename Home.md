@@ -39,7 +39,7 @@
 33. (6) [[Air Refugee]]
 34. (2) [[Humanitarians United]]
 35. (2) [[Dating App]]
-36. (8) [[Receipt Parser and Finance Tracker]]
+36. (10) [[Receipt Parser and Finance Tracker]]
 37. (4) [Social Traveling Application](https://github.com/cs428TAs/cs428_w2016/wiki/Social-Traveling-Application)
 38. (4) [[Pandemic (Board Game) Dynamic App]]
 39. (2) [["GeoProfile" Social networking app]]
