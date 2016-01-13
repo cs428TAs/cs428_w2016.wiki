@@ -10,7 +10,7 @@ Of course, if we discover a feature that we believe would be helpful and we have
 
 ## Interested Individuals ##
 * Bryce Frost  
-* Jeff Burgin  
+* [Jeff Burgin](https://github.com/jburgin)
 * Emily Foley  
 * Dan Booher
 * Nathan Wohlgemuth
