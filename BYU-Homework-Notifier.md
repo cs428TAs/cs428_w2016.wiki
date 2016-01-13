@@ -59,3 +59,4 @@ The plan is to release this game to the Apple App Store and the Google Play Stor
 * Madison Brooks
 * Nathan Tylka
 * Sean Miller
+* Jacob Knudsen
