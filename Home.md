@@ -18,7 +18,7 @@
 12. (17) [[BYU Homework Notifier]]
 13. (20) [[Digital Wait Staff]]
 14. (1) [[Red November]]
-15. (3) [[Translation and Analytical Writing Tool]]
+15. (3) [[Tool to Write]]
 16. (5) [[Data Driven C++ Game Engine]]
 17. (7) [[RoboTanks]]
 18. (2) [[Gift card/Store points exchange]]
