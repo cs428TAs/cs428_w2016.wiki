@@ -28,7 +28,7 @@ The Church hosts an annual game-making competition that we could enter using thi
 
 
 ## Those who are on the path that rocks
-* Justin Liu
+1. Justin Liu
 * David Taylor
 * [Christopher Ward](https://github.com/cward5)
 * Jansen McQuivey
