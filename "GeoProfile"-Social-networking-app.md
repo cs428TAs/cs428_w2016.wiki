@@ -51,5 +51,5 @@ The tags registered in this screenshot were all cached in our CS360 classroom at
 
 ##Interested Persons
 
-1. Curtis Merrell
+1. [Curtis Merrell] (https://github.com/csmerrell)
 * (Add your name here)
