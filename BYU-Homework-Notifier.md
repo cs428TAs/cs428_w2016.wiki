@@ -60,3 +60,4 @@ The plan is to release this game to the Apple App Store and the Google Play Stor
 * Nathan Tylka
 * Sean Miller
 * Jacob Knudsen
+* [James Larsen](https://github.com/phobos2390)
