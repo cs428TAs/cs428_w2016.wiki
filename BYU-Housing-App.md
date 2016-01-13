@@ -38,4 +38,4 @@ This depends on the team. I'm imagining a web and iOS app initially with possibi
 
 ### Interested in Being Part of the Team:
 1. Chloe Sumsion 
-2. 
+2. Stephen Jensen
