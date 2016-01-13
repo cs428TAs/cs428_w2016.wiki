@@ -46,3 +46,4 @@ This depends on the team. I'm imagining a web and iOS app initially with possibi
 7. Bryce Frost
 8. Emily Morgan
 9. Jeff Burgin
+10. Micah Weatherhead
