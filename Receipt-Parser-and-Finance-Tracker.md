@@ -11,6 +11,6 @@ Of course, if we discover a feature that we believe would be helpful and we have
 ## Interested Individuals ##
 * Bryce Frost  
 * [Jeff Burgin](https://github.com/jburgin)
-* Emily Foley  
+* Emily Morgan
 * Dan Booher
 * Nathan Wohlgemuth
