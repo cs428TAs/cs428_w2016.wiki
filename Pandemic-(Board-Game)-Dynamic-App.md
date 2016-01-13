@@ -31,3 +31,4 @@ Because the board game owners also own the existing app, we would not be able to
 ## Interested Individuals
 
 * [Brandt Elison](https://github.com/elison22)
+* Chad Bacon
