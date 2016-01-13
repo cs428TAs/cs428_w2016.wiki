@@ -41,3 +41,4 @@ This project is very flexible. It could be as simple as getting a community toge
 1. Garrett Hartley
 1. Jacob Holloway
 1. [Ethan Neal](https://github.com/ethanln)
+1. Dane Bartholomew
