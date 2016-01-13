@@ -36,7 +36,7 @@ APIs can be used for dictionary definitions and synonyms as well (aka outsourcin
 Time is money for translators (and students writing essays), and a lot of money goes into translation. If this is done well, this could become a very popular tool, by many types of users.
 
 ## Interested individuals
-* Joshua Mathias
+1. Joshua Mathias
 * Ken Reese
 * Paul Soderquist
 * Scott Hampton
