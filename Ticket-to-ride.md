@@ -27,3 +27,4 @@ Simply put: We take the board game "Ticket to Ride" and make it a digital multip
 * Sam Warnick
 * Curtis Wigington
 * Daniel Lee
+* Nathan Wohlgemuth
