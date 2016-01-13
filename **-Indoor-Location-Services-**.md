@@ -9,6 +9,7 @@
 * Connor Smith
 * Jeff Burgin
 * Chloe Sumsion
+* Kyle Hadley
 
 ***
 ***
