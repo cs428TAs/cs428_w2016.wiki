@@ -33,7 +33,7 @@
 27. (18) [[Neighborhood Tool Shed]]
 28. (1) [[Rail Baron (Board Game to convert to computer game)]]
 29. (0) [[Attack on Titan phone game]]
-30. (6) [[** Indoor Location Services **]]
+30. (7) [[** Indoor Location Services **]]
 31. (1) [[Spoiler Protection Filter]]
 32. (3) [[Here]]
 33. (7) [[Attorney Search Engine]]
