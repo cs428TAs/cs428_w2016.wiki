@@ -19,7 +19,6 @@ It's an interesting concept that could potentially break out beyond the class.
 
 ##Interested Individuals
 1. Thomas Tingey
-* Zack Porter
 * Jacob Glad
 * Davis Hyer
 * Chad Bacon
