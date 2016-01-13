@@ -45,4 +45,5 @@
 39. (2) [["GeoProfile" Social networking app]]
 40. (9) [[BYU Housing App]]
 41. (1) [Page scanning/digitizing app](https://github.com/cs428TAs/cs428_w2016/wiki/Page-scanning-digitizing-app.)
-42. (# of interested individuals) Name of project linked to description
+42. (1) [[Kingdom Builder Board Game]]
+43. (# of interested individuals) Name of project linked to description
