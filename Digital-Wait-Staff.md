@@ -40,3 +40,4 @@ It's an interesting concept that could potentially break out beyond the class.
 * Jonathan Kline
 * Daniel Lee
 * Connor Smith
+* Chloe Sumsion
