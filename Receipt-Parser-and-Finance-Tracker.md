@@ -1,4 +1,5 @@
 **Project Description**
+
 The goal for this project is to create a Desktop/Mobile (Android) app that allows the user to take a picture of a receipt, process that receipt using Optical Character Recognition (OCR), and allow that user to track their spending on individual items, item types, stores, or other categories.
  
 This project will also entail some machine learning as we plan for the OCR to predict and correct itself if it parses out an item from a receipt that it does not recognize (misspelled words from the OCR). 
