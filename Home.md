@@ -6,7 +6,7 @@
 
 ## Proposed Projects
 1. (11) [[Smart Rock Climbing]]
-2. (0) [[Register-BYU]]
+2. (1) [[Register-BYU]]
 3. (2) [[K-12 Classroom Engagement Platform]]
 4. (22) [[Unity Game: Platformer with Layers]]
 5. (6) [[Ponderize App]]
