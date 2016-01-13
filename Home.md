@@ -41,7 +41,7 @@
 36. (10) [[Receipt Parser and Finance Tracker]]
 37. (4) [Social Traveling Application](https://github.com/cs428TAs/cs428_w2016/wiki/Social-Traveling-Application)
 38. (4) [[Pandemic (Board Game) Dynamic App]]
-39. (2) [["GeoProfile" Social networking app]]
+39. (3) [["GeoProfile" Social networking app]]
 40. (15) [[BYU Housing App]]
 41. (1) [Page scanning/digitizing app](https://github.com/cs428TAs/cs428_w2016/wiki/Page-scanning-digitizing-app.)
 42. (1) [[Kingdom Builder Board Game]]
