@@ -21,3 +21,4 @@ We will working with a local attorney who is interested in the project. As such,
 * Scott Hampton
 * Ray Nelson
 * Josh Mathias
+* Nathan Wohlgemuth
