@@ -20,3 +20,5 @@ Please add your name to the list if you would like to contribute to solving a gl
 2. Joshua Katuka
 3. Joey Nelson 
 4. Hayden Newey
+5. Daniel Ribble
+6. Paul Cloward
