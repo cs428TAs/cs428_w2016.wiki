@@ -41,6 +41,5 @@ I have a proof of concept implementation using a Support Vector Machine and a Hi
 1. Tyler Davis
 * Danny North
 * Steve Pulsipher
-* Caleb Tonkinson
 * Joshua Katuka
 * Steven Carroll
