@@ -40,3 +40,4 @@ This depends on the team. I'm imagining a web and iOS app initially with possibi
 1. Chloe Sumsion 
 2. Stephen Jensen
 3. Tyler Davis
+4. Trent Hyer
