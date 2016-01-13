@@ -9,8 +9,8 @@ Another possible feature that has been mentioned would be a predictive shopping 
 Of course, if we discover a feature that we believe would be helpful and we have the time to do it while doing this project, it very well can be included as well.
 
 ## Interested Individuals ##
-Bryce Frost  
-Jeff Burgin  
-Emily Foley  
-Dan Booher
-Nathan Wohlgemuth
+* Bryce Frost  
+* Jeff Burgin  
+* Emily Foley  
+* Dan Booher
+* Nathan Wohlgemuth
