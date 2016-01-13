@@ -68,3 +68,4 @@ Something like this:
 * [Matthew Shurtz](https://github.com/shurtzm)
 * [Nathan Tylka](https://github.com/darkflameofbero)
 * [Jeffrey Thompson](https://github.com/fudge22)
+* [Kristopher Miles](https://github.com/kristopher-miles)
