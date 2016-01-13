@@ -50,3 +50,4 @@ The plan is to release this app to the Apple App Store and the Google Play Store
 * Sam Warnick
 * Dane Bartholomew
 * Elizabeth Ottinger
+* Madison Brooks
