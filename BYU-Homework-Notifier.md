@@ -56,3 +56,4 @@ The plan is to release this game to the Apple App Store and the Google Play Stor
 * Adrian Foong
 * Elizabeth Ottinger
 * Dane Bartholomew
+* Madison Brooks
