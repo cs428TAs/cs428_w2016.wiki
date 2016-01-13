@@ -50,7 +50,6 @@ This is an awesome premise that has a lot of potential to be improved upon. Any 
 * [Andrew Wheeler](https://github.com/awheeler294)
 * [Steven Carroll] (https://github.com/StevenC4)
 * Jared Crystal
-* Tyler Davis
 * Bentz Edwards
 * Jared Neil
 * Stephen Jensen
