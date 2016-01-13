@@ -35,7 +35,7 @@ The plan is to release this app to the Apple App Store and the Google Play Store
 
 ## Interested Individuals
 
-* [Danny North](https://github.com/dnorth)
+1. [Danny North](https://github.com/dnorth)
 * [Travis Grossen](https://github.com/tgrossen)
 * Steve Pulsipher
 * [Nathan Davis](https://github.com/nathand8)
