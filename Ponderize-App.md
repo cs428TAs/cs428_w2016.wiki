@@ -16,7 +16,7 @@ Elder Durrant gave a [talk](https://www.lds.org/general-conference/2015/10/my-he
 * Postgresql for data storage
 
 ##Interested Individuals
-* Tyler Davis
+1. Tyler Davis
 * Tanner Madsen
 * Davis Hyer
 * Jordan Millard
