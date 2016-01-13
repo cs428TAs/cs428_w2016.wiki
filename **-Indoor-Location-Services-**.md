@@ -1,6 +1,6 @@
 
 # Interested Individuals
-* Kyle Pontius
+1 Kyle Pontius
 * Kevin Reece
 * Jacob Holloway
 * Joseph Gremlich
