@@ -53,4 +53,4 @@ This is an awesome premise that has a lot of potential to be improved upon. Any 
 * Tyler Davis
 * Bentz Edwards
 * Jared Neil
-* Jeff Burgin
+* [Jeff Burgin](https://github.com/jburgin)
