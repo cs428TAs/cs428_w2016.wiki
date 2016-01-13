@@ -18,6 +18,4 @@ Please add your name to the list if you would like to contribute to solving a gl
 ##Interested Individuals
 1. Garrett Cox
 2. Joshua Katuka
-3. Joey Nelson
-4. Jane Ostergar
- 
+3. Joey Nelson 
