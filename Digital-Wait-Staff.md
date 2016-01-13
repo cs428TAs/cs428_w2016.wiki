@@ -39,3 +39,4 @@ It's an interesting concept that could potentially break out beyond the class.
 * Sam Warnick
 * Jonathan Kline
 * Daniel Lee
+* Connor Smith
