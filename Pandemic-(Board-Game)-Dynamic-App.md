@@ -8,11 +8,11 @@ Currently there is a pretty cool app for this in the app store for $5-$7. It is 
 
 The current app focuses on implementing a really nice version of the original board game. The goal of our dynamic pandemic app would be to allow for custom boards and new roles as plugins to the base game without having to recompile the code base.
 
-### Maps
+#### Maps
 
 The game board is a world map of linked cities. The dynamic app would allow for different boards than the original game board.
 
-### Roles
+#### Roles
 
 At the beginning of a game each player selects a role card that gives them one or more special abilities throughout the game. There are 7 roles in the original game, but the dynamic app would allow new roles to be released as plugins.
 
