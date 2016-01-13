@@ -46,4 +46,4 @@ It's an interesting concept that could potentially break out beyond the class.
 * [Travis Grossen](https://github.com/tgrossen)
 * Madison Brooks
 * Scott Hampton
-* Jeffrey Thompson (https://github.com/fudge22)
+* [Jeffrey Thompson](https://github.com/fudge22)
