@@ -38,7 +38,7 @@ I have a proof of concept implementation using a Support Vector Machine and a Hi
 
 ## Interested Individuals
 
-* Tyler Davis
+1. Tyler Davis
 * Danny North
 * Steve Pulsipher
 * Caleb Tonkinson
