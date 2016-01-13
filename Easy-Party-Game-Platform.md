@@ -59,3 +59,4 @@ This is an awesome premise that has a lot of potential to be improved upon. Any 
 * [Matthew Shurtz](https://github.com/shurtzm)
 * Bryce Frost
 * Jeff Burgin
+* James Petmecky
