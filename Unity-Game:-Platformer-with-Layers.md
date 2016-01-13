@@ -64,3 +64,4 @@ Something like this:
 * [Wyatt Earnshaw](https://github.com/bigdub)
 * [Garrett Hartley](https://github.com/GarrettHartley)
 * [Aaron Sheffield](https://github.com/aaronms)
+* [Daniel Ribble](https://github.com/DrOnionMonkey)
