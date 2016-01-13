@@ -53,12 +53,9 @@ This is an awesome premise that has a lot of potential to be improved upon. Any 
 * Bentz Edwards
 * Jared Neil
 * Stephen Jensen
-* Emily Morgan
 * Aaron Sheffield
 * [Thomas Hansen](https://github.com/thomas4019)
 * [Matthew Shurtz](https://github.com/shurtzm)
-* Bryce Frost
-* Jeff Burgin
 * James Petmecky
 * Levi Rodriguez
 * Dan Booher
