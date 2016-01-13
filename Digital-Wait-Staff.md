@@ -22,6 +22,8 @@ It's an interesting concept that could potentially break out beyond the class.
 * Jacob Glad
 * Davis Hyer
 * Chad Bacon
+* Casey Bacon
+* Kevin Johansen
 * Levi Rodriguez
 * Kyle Pontius
 * Andrew Wallace
