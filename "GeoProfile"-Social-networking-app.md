@@ -47,3 +47,8 @@ The tags registered in this screenshot were all cached in our CS360 classroom at
   <li>Means to filter out adult/inappropriate/spam content</li>
   <li>Report users for bad behavior</li>
 </ul>
+
+
+##Interested Persons
+
+1) Curtis Merrell
