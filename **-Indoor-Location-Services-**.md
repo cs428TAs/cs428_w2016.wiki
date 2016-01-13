@@ -7,6 +7,7 @@
 * Caleb Tonkinson
 * Jacob Glad
 * Connor Smith
+* Jeff Burgin
 
 ***
 ***
