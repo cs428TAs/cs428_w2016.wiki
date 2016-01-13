@@ -23,3 +23,4 @@ An EC2 instance is currently running the server code. An endpoint is available [
 
 ##Interested Individuals
 * Trent Hyer
+* Jordan Taylor
