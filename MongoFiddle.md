@@ -5,4 +5,3 @@ It's like JSFiddle but it lets you spin up a mongo lite db in local memory and t
 
 ## Interested Individuals
 * Bret Anderson
-* Thomas Hansen
