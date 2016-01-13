@@ -49,3 +49,4 @@ This depends on the team. I'm imagining a web and iOS app initially with possibi
 10. Micah Weatherhead
 11. Kyle Pontius
 12. [Sean Lane](https://github.com/seanlane)
+13. [Thomas Hansen](https://github.com/thomas4019)
