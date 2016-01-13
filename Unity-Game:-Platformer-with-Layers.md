@@ -67,3 +67,4 @@ Something like this:
 * [Daniel Ribble](https://github.com/DrOnionMonkey)
 * [Matthew Shurtz](https://github.com/shurtzm)
 * [Nathan Tylka](https://github.com/darkflameofbero)
+* [Jeffrey Thompson](https://github.com/fudge22)
