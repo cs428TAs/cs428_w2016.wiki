@@ -9,7 +9,7 @@
 5. [Layered Unity Platformer](https://github.com/LayeredPlatformer/LayeredPlatformerUnity/wiki)
 6. [DateRate](https://github.com/zjensen/DateRate/wiki)
 7. [Community Library] (https://github.com/majestic-wallabies/CommunityLibrary/wiki)
-8. [BYU Housing App] (https://github.com/samwarnick/BYUHousingApp/wiki/BYU-Housing-App-Home)
+8. [BYU Housing App] (https://github.com/samwarnick/BYUHousingApp/wiki)
 9. [The Ghost App] (https://github.com/japhib/GhostApp/wiki)
 10. [Smart Rock Climbing] (https://github.com/smartrockclimbing/Smart-Rock-Climbing/wiki)
 
