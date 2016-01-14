@@ -8,7 +8,7 @@
 4. [Party Game Platform](https://github.com/seanlane/Party-Game-Platform)
 5. [Layered Unity Platformer](https://github.com/LayeredPlatformer/LayeredPlatformerUnity/wiki)
 6. [DateRate](https://github.com/zjensen/DateRate/wiki)
-7. [Community Library] (https://github.com/majestic-wallabies/CommunityLibrary)
+7. [Community Library] (https://github.com/majestic-wallabies/CommunityLibrary/wiki)
 
 ## Proposed Projects
 1. (15) [[Smart Rock Climbing]]
