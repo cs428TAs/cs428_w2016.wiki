@@ -5,6 +5,7 @@
 1. [Data Driven C++ Game Engine](https://github.com/JTensai/HiveEngine/wiki)
 2. [Neighborhood Tool Shed](https://github.com/thread-speaker/NeighborhoodToolShed)
 3. [RoboTanks](https://github.com/OriginalTanks/tanks/wiki)
+4. [Party Game Platform](https://github.com/seanlane/Party-Game-Platform)
 
 ## Proposed Projects
 1. (15) [[Smart Rock Climbing]]
