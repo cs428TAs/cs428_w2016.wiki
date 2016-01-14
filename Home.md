@@ -12,6 +12,7 @@
 8. [BYU Housing App] (https://github.com/samwarnick/BYUHousingApp/wiki)
 9. [The Ghost App] (https://github.com/japhib/GhostApp/wiki)
 10. [Smart Rock Climbing] (https://github.com/smartrockclimbing/Smart-Rock-Climbing/wiki)
+11. [Ticket to Ride] (https://github.com/bmcgary/TicketToRide/wiki)
 
 ## Proposed Projects
 1. (15) [[Smart Rock Climbing]]
