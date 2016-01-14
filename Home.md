@@ -10,6 +10,7 @@
 6. [DateRate](https://github.com/zjensen/DateRate/wiki)
 7. [Community Library] (https://github.com/majestic-wallabies/CommunityLibrary/wiki)
 8. [BYU Housing App] (https://github.com/samwarnick/BYUHousingApp/wiki)
+10.[The Ghost App] (https://github.com/japhib/GhostApp/wiki)
 
 ## Proposed Projects
 1. (15) [[Smart Rock Climbing]]
@@ -20,7 +21,6 @@
 7. (5) [[Seadlng]]
 8. (30) [[Ticket to Ride]]
 9. (5) [[Whiteboard to Cloud]]
-10. (16) [[The Ghost App]]
 12. (23) [[BYU Homework Notifier]]
 13. (29) [[Digital Wait Staff]]
 14. (1) [[Red November]]
