@@ -10,7 +10,7 @@
 6. [DateRate](https://github.com/zjensen/DateRate/wiki)
 7. [Community Library] (https://github.com/majestic-wallabies/CommunityLibrary/wiki)
 8. [BYU Housing App] (https://github.com/samwarnick/BYUHousingApp/wiki)
-10.[The Ghost App] (https://github.com/japhib/GhostApp/wiki)
+9. [The Ghost App] (https://github.com/japhib/GhostApp/wiki)
 
 ## Proposed Projects
 1. (15) [[Smart Rock Climbing]]
