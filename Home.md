@@ -9,6 +9,7 @@
 5. [Layered Unity Platformer](https://github.com/LayeredPlatformer/LayeredPlatformerUnity/wiki)
 6. [DateRate](https://github.com/zjensen/DateRate/wiki)
 7. [Community Library] (https://github.com/majestic-wallabies/CommunityLibrary/wiki)
+8. [BYU Housing App] (https://github.com/samwarnick/BYUHousingApp/wiki)
 
 ## Proposed Projects
 1. (15) [[Smart Rock Climbing]]
