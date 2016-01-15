@@ -5,7 +5,7 @@
 1. [Data Driven C++ Game Engine](https://github.com/JTensai/HiveEngine/wiki)
 2. [Neighborhood Tool Shed](https://github.com/thread-speaker/NeighborhoodToolShed)
 3. [RoboTanks](https://github.com/OriginalTanks/tanks/wiki)
-4. [Party Game Platform](https://github.com/seanlane/Party-Game-Platform)
+4. [Party Game Platform](https://github.com/davityle/party-game-platform/wiki)
 5. [Layered Unity Platformer](https://github.com/LayeredPlatformer/LayeredPlatformerUnity/wiki)
 6. [DateRate](https://github.com/zjensen/DateRate/wiki)
 7. [Community Library] (https://github.com/majestic-wallabies/CommunityLibrary/wiki)
