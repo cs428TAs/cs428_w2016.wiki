@@ -15,6 +15,7 @@
 11. [Ticket to Ride] (https://github.com/bmcgary/TicketToRide/wiki)
 12. [Pandemic App](https://github.com/Bobulator/Pandemic/wiki/Trello-Link)
 13. [Law Lineup](https://github.com/shampto3/lawlineuppublic/wiki)
+14. [Receipt Parser and Finance Tracker](https://github.com/ReceiptParser/Java-App/wiki)
 
 ## Proposed Projects
 1. (15) [[Smart Rock Climbing]]
