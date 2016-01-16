@@ -7,7 +7,7 @@
 3. [RoboTanks](https://github.com/OriginalTanks/tanks/wiki)
 4. [Party Game Platform](https://github.com/davityle/party-game-platform/wiki)
 5. [Layered Unity Platformer](https://github.com/LayeredPlatformer/LayeredPlatformerUnity/wiki)
-6. [RateAndDate](http://rateanddate.wikia.com/wiki/RateAndDate_Wikia)
+6. [RateAndDate](https://github.com/Jeutnarg/RateAndDate/wiki)
 7. [Community Library] (https://github.com/majestic-wallabies/CommunityLibrary/wiki)
 8. [BYU Housing App] (https://github.com/samwarnick/BYUHousingApp/wiki)
 9. [The Ghost App] (https://github.com/japhib/GhostApp/wiki)
