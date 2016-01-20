@@ -3,7 +3,7 @@
 
 ## Final Projects
 1. [Data Driven C++ Game Engine](https://github.com/JTensai/HiveEngine/wiki)
-2. [Neighborhood Tool Shed](https://github.com/thread-speaker/NeighborhoodToolShed)
+2. [Neighborhood Tool Shed](https://github.com/thread-speaker/NeighborhoodToolShed/wiki)
 3. [RoboTanks](https://github.com/OriginalTanks/tanks/wiki)
 4. [Party Game Platform](https://github.com/davityle/party-game-platform/wiki)
 5. [Layered Unity Platformer](https://github.com/LayeredPlatformer/LayeredPlatformerUnity/wiki)
