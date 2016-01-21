@@ -1,7 +1,7 @@
 # BYU Homework Notifier
 
 ## Basic Idea 
-(actually make a difference for current and future students)
+#(actually make a difference for current and future students)
 
 Have you ever forgotten a homework assignment was due, had no idea there was a homework assignment, or just didn't plan enough time for your homework?
 
