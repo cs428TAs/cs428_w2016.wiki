@@ -20,6 +20,11 @@ This should be very simple.
  * Daily
  * Weekly
  * Monthly
+* School Plugin (optional) - Make it so it works with other schools other than byu
+ * BYU
+ * UVU
+ * USU
+ * ...
  
 
 ## Target platforms
