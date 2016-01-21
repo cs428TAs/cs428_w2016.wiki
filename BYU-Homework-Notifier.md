@@ -6,15 +6,24 @@ Have you ever forgotten a homework assignment was due, had no idea there was a h
 
 The idea is to create an application that knows exactly when your homework assignments are due and can be configured to notify you when an assignment should be worked on or is due.
 
-## How
+## Target platforms
 
-* Due Dates
+Android is the primary platform.  If that is completed fast enough, additional platforms may be considered.
 
- * The initial thought is to simple parse learning suites assignments/grades page and grab the assignments due dates.
+## Technologies (open to better suggestions)
+
+* Android Studio (java) - Back-end/Front-end
+* FireBase - Data Sync (optional)
+
+## Project Breakdown
+
+* Homework Due Dates
+
+ * The initial thought is to simply parse learning suites assignments/grades page and grab the assignments due dates.
 
  * We could possibly add support for external pages or manual entering/altering due dates
 
-* Notifications
+* Due Date Notifications
 
  * We could use libraries for integration with Google Calendar, Outlook, or some basic alarm library.
 
@@ -22,9 +31,8 @@ The idea is to create an application that knows exactly when your homework assig
 
  * Simple data could be stored from each user by the course number and assignment name by key words. After completing an assignment we could survey how long that assignment took the student. Store the information of the course number, the assignment name and how long it took the student. As the semesters go on the data would become more and more accurate.
 
-## Target platforms
-
-Android and iOS are the primary platforms.  If those two are completed fast enough, additional platforms may be considered.
+* Work done
+ * We have already contacted the necessary parties to obtain access to learning suite authentication. So that won't be an issue.
 
 ## Future after CS428
 
