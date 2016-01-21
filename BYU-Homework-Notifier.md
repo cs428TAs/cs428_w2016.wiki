@@ -22,6 +22,9 @@ This should be very simple.
  * Snoozable
 * Plannable
  * Drag reminder calendar - Customize when you will be notified
+* Homework Time Tracker
+ * Allow user to track how long the assignment took
+ * Using previous data estimate how long it will take to complete assignment
 * Import/Export
  * Syc with, import from, or export to
   * Google Calendar
