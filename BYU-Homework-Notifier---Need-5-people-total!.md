@@ -7,6 +7,8 @@ Have you ever forgotten a homework assignment was due, had no idea there was a h
 
 The idea is to create an application that knows exactly when your homework assignments are due and can be configured to notify you when an assignment should be worked on or is due.
 
+This should be very simple.
+
 ## Target platforms
 
 Android is the primary platform.  
