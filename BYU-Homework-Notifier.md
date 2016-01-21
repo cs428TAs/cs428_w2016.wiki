@@ -33,6 +33,10 @@ This should be very simple.
 
 Android is the primary platform.  
 If that is completed fast enough, additional platforms may be considered.
+* IOS
+* Windows Desktop
+* MacOS
+* Linux
 
 ## Technologies (open to better suggestions)
 
