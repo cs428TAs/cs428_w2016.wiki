@@ -20,6 +20,8 @@ This should be very simple.
  * Daily
  * Weekly
  * Monthly
+* Plannable
+ * Drag reminder calendar - Customize when you will be notified
 * School Plugin (optional) - Make it so it works with other schools other than byu
  * BYU
  * UVU
