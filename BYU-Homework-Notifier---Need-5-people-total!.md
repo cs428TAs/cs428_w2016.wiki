@@ -9,6 +9,19 @@ The idea is to create an application that knows exactly when your homework assig
 
 This should be very simple.
 
+## Features
+
+* Auto Generated Reminders
+ * When you should start homework, maybe a week in advance.
+ * Due Date reminder either the day of or day before
+ * Customizable
+ * Snoozable
+* Auto generated To-Do List
+ * Daily
+ * Weekly
+ * Monthly
+ 
+
 ## Target platforms
 
 Android is the primary platform.  
