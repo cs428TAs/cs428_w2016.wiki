@@ -50,7 +50,7 @@ The plan is to release this game to the Apple App Store and the Google Play Stor
 * (your idea here)
 
 ## Current Interested Individuals 2/5
-* [David Taylor](https://github.com/longlostbro)
+1. [David Taylor](https://github.com/longlostbro)
 * [Justin Liu](https://github.com/liukaichi)
 
 ## Previously Interested Individuals
