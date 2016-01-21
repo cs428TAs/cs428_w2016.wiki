@@ -22,6 +22,11 @@ This should be very simple.
  * Snoozable
 * Plannable
  * Drag reminder calendar - Customize when you will be notified
+* Import/Export
+ * Syc with, import from, or export to
+  * Google Calendar
+  * Outlook
+  * ICalendar
 * School Plugin (optional) - Make it so it works with other schools other than byu
  * BYU
  * UVU
