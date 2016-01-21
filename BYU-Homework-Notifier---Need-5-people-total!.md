@@ -11,15 +11,15 @@ This should be very simple.
 
 ## Features
 
+* Auto generated To-Do List
+ * Daily
+ * Weekly
+ * Monthly
 * Auto Generated Reminders
  * When you should start homework, maybe a week in advance.
  * Due Date reminder either the day of or day before
  * Customizable
  * Snoozable
-* Auto generated To-Do List
- * Daily
- * Weekly
- * Monthly
 * Plannable
  * Drag reminder calendar - Customize when you will be notified
 * School Plugin (optional) - Make it so it works with other schools other than byu
