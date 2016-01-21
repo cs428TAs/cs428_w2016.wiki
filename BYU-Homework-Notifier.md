@@ -1,6 +1,6 @@
 # BYU Homework Notifier
 
-## Basic Idea
+## Basic Idea (actually make a difference for current and future students)
 
 Have you ever forgotten a homework assignment was due, had no idea there was a homework assignment, or just didn't plan enough time for your homework?
 
@@ -8,7 +8,8 @@ The idea is to create an application that knows exactly when your homework assig
 
 ## Target platforms
 
-Android is the primary platform.  If that is completed fast enough, additional platforms may be considered.
+Android is the primary platform.  
+If that is completed fast enough, additional platforms may be considered.
 
 ## Technologies (open to better suggestions)
 
