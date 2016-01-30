@@ -1,4 +1,4 @@
-Note: If this seems slightly off, I blame this: https://github.com/cs428TAs/cs428_w2016/wiki/Easy-Party-Game-Platform/_compare/f5cd9d622fabb5e7dc9c0dd3989a53001fb3353d...1c621059a7a52ea2563872e5de8725cbc09de8ae
+Note: If the page seems slightly off, I blame this: https://github.com/cs428TAs/cs428_w2016/wiki/Easy-Party-Game-Platform/_compare/f5cd9d622fabb5e7dc9c0dd3989a53001fb3353d...1c621059a7a52ea2563872e5de8725cbc09de8ae
 
 ## Overview
 
