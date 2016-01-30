@@ -13,7 +13,7 @@
 9. [The Ghost App] (https://github.com/japhib/GhostApp/wiki)
 10. [Smart Rock Climbing] (https://github.com/smartrockclimbing/Smart-Rock-Climbing/wiki)
 11. [Ticket to Ride] (https://github.com/bmcgary/TicketToRide/wiki)
-12. [Pandemic App](https://github.com/Bobulator/Pandemic/wiki/Trello-Link)
+12. [Pandemic App](https://github.com/Bobulator/Pandemic/wiki)
 13. [Law Lineup](https://github.com/shampto3/lawlineuppublic/wiki)
 14. [Receipt Parser and Finance Tracker](https://github.com/ReceiptParser/Java-App/wiki)
 15. [BYU-Homework-Notifier](https://github.com/cs428TAs/cs428_w2016/wiki/BYU-Homework-Notifier)
