@@ -84,6 +84,11 @@ The plan is to release this game to the Apple App Store and the Google Play Stor
 ## Current Interested Individuals 2/5
 1. [David Taylor](https://github.com/longlostbro)
 * [Justin Liu](https://github.com/liukaichi)
+* [Tanner Madsen]
+* [Cache Staheli]
+* [Amanda Fischer]
+* [Nick Harrison]
+
 
 ## Previously Interested Individuals
 1. [David Taylor](https://github.com/longlostbro)
