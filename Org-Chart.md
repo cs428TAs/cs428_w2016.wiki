@@ -1,1 +1,1 @@
-![Org Chart](https://dm2302files.storage.live.com/y3pIEhjykCI-It56j-apg5tSceqQDSHLJNWHj2UPC9q3bSrj9irGIJ4DyxpssSg2VOkvqkh7lwgan4PH_tXaTKP_VucPUhQUbVcGuHVRPCnur-rjZsr4XSsd6dZazAqzSIrfYQ_0nor5ri_gI58MC78uA/Org%20Chart%20-%20Org%20Chart.jpeg?psid=1&width=320&height=168&cropMode=center)
+![Org Chart](https://s3-us-west-2.amazonaws.com/cs456-images/Org+Chart+-+Org+Chart.jpeg)
