@@ -89,7 +89,7 @@ The plan is to release this game to the Apple App Store and the Google Play Stor
 * [Cache Staheli]
 * [Amanda Fischer]
 * [Nick Harrison]
-
+<!--
 ## Previously Interested Individuals
 1. [David Taylor](https://github.com/longlostbro)
 * Jacob Glad
@@ -112,4 +112,4 @@ The plan is to release this game to the Apple App Store and the Google Play Stor
 * Nathan Tylka
 * Sean Miller
 * Jacob Knudsen
-* [James Larsen](https://github.com/phobos2390)
+* [James Larsen](https://github.com/phobos2390)-->
