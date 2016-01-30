@@ -1,4 +1,3 @@
-## Project Deliverables
 1. [Data Driven C++ Game Engine](https://github.com/JTensai/HiveEngine/wiki)
 2. [Neighborhood Tool Shed](https://github.com/thread-speaker/NeighborhoodToolShed/wiki)
 3. [RoboTanks](https://github.com/OriginalTanks/tanks/wiki)
