@@ -89,27 +89,3 @@ The plan is to release this game to the Apple App Store and the Google Play Stor
 * [Cache Staheli]
 * [Amanda Fischer]
 * [Nick Harrison]
-<!--
-## Previously Interested Individuals
-1. [David Taylor](https://github.com/longlostbro)
-* Jacob Glad
-* Zack Porter
-* Chad Bacon
-* Chao Wang
-* Tanner Madsen
-* Ethan Neal
-* Steve Pulsipher
-* Luke Dickinson
-* [Tyson Decker](https://github.com/tdecker91)
-* [Chris Prestwich](https://github.com/capchu)
-* Michael Call
-* Steven Carroll
-* [Justin Liu](https://github.com/liukaichi)
-* Adrian Foong
-* Elizabeth Ottinger
-* Dane Bartholomew
-* Madison Brooks
-* Nathan Tylka
-* Sean Miller
-* Jacob Knudsen
-* [James Larsen](https://github.com/phobos2390) -->
