@@ -1,3 +1,5 @@
+Note: If this seems slightly off, I blame this: https://github.com/cs428TAs/cs428_w2016/wiki/Easy-Party-Game-Platform/_compare/f5cd9d622fabb5e7dc9c0dd3989a53001fb3353d...1c621059a7a52ea2563872e5de8725cbc09de8ae
+
 ## Overview
 
 The goal of this project is to have a fun and awesome party game up and running for any number of individuals within 30 seconds. For anyone familiar with the Jackbox Party Pack available on [PC via Steam](http://store.steampowered.com/app/331670/) or on the [XBox1](http://store.xbox.com/en-US/Xbox-One/Games/The-Jackbox-Party-Pack/36d72f0a-b5aa-4010-8f9f-357ca00c6fe2) (among other platforms), this project aims to do something similar. By hosting a web application that functions as a game server and dashboard, any person with a smart phone or device capable of running an Internet browser can have an awesome local multiplayer gaming experience, no matter their background or previous experience.
