@@ -1,2 +1,2 @@
-1. [Org Chart](https://www.lucidchart.com/publicSegments/view/d2dafd24-090a-47ff-914e-035cef5ab663/image.jpeg)
+1. [[Org Chart]]
 2. [Requirements Document](https://onedrive.live.com/redir?resid=f7b707237cb256e8!4308&authkey=!AG39tnWMADuoqOA&ithint=file%2cdocx)
