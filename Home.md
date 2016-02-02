@@ -16,7 +16,7 @@
 12. [Pandemic App](https://github.com/Bobulator/Pandemic/wiki)
 13. [Law Lineup](https://github.com/shampto3/lawlineuppublic/wiki)
 14. [Receipt Parser and Finance Tracker](https://github.com/ReceiptParser/Java-App/wiki)
-15. [BYU-Homework-Notifier](https://github.com/cs428TAs/cs428_w2016/wiki/BYU-Homework-Notifier)
+15. [Homework-Notifier](https://github.com/SimplifiedSolutions/HomeworkNotifier/wiki)
 
 ## Proposed Projects
 1. (15) [[Smart Rock Climbing]]
