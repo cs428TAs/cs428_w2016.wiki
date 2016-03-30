@@ -4,7 +4,7 @@
 ## Final Project Videos
 Add your team name to this list, make your team name a hyperlink to your video, include the length of the video in parentheses (min:sec).
 
-1. [ClimbSmart](link here) (min:sec)
+1. [Smart Rock Climbing](link here) (min:sec)
 
 ## Final Projects
 1. [Data Driven C++ Game Engine](https://github.com/JTensai/HiveEngine/wiki)
