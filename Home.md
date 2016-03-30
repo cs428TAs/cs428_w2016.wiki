@@ -1,6 +1,11 @@
 # Welcome to the CS 428 wiki!
 ## We will use this wiki to host the Kickstarter. After the projects have either been funded or dropped, this site will hold the links to each project's Github page.
 
+## Final Project Videos
+Add your team name to this list, make your team name a hyperlink to your video, include the length of the video in parentheses (min:sec).
+
+1. [ClimbSmart](link here) (min:sec)
+
 ## Final Projects
 1. [Data Driven C++ Game Engine](https://github.com/JTensai/HiveEngine/wiki)
 2. [Neighborhood Tool Shed](https://github.com/thread-speaker/NeighborhoodToolShed/wiki)
