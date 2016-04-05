@@ -5,6 +5,7 @@
 Add your team name to this list, make your team name a hyperlink to your video, include the length of the video in parentheses (min:sec).
 
 1. [Smart Rock Climbing](link here) (min:sec)
+2. [Community Library Video](https://drive.google.com/open?id=0B6NjfcdeUT1pWmFuNGdTOE1sOUk) (2:11)
 
 ## Final Projects
 1. [Data Driven C++ Game Engine](https://github.com/JTensai/HiveEngine/wiki)
