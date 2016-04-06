@@ -12,6 +12,7 @@ Add your team name to this list, make your team name a hyperlink to your video, 
 6. [The Ghost App](https://youtu.be/HsFc2ZDkjN0) (3:44)
 7. [Receipt Parser](https://youtu.be/ZA3mdisYXg8) (2:35)
 8. [Law Lineup] (https://youtu.be/eYjNmBXQG8U) (2:03)
+9. [Homework-Notifier] (https://drive.google.com/file/d/0B5xDWPeY3kHpUHNGMVZJZlZDTEU/preview) (2:15)
 
 ## Final Projects
 1. [Data Driven C++ Game Engine](https://github.com/JTensai/HiveEngine/wiki)
