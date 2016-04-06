@@ -5,7 +5,7 @@
 Add your team name to this list, make your team name a hyperlink to your video, include the length of the video in parentheses (min:sec).
 
 1. [Smart Rock Climbing](https://drive.google.com/open?id=0B4YB8Lvxqa2iNkI1LTlTdVN3Znc) (3:20)
-2. [Community Library Video](https://drive.google.com/open?id=0B6NjfcdeUT1pWmFuNGdTOE1sOUk) (2:11)
+2. [Community Library](https://drive.google.com/open?id=0B6NjfcdeUT1pWmFuNGdTOE1sOUk) (2:11)
 3. [Rate and Date](https://www.youtube.com/watch?v=dLCeZIUDsgo) (2:56)
 4. [The Gear of Kronos](https://www.youtube.com/watch?v=__WBqwHOC7s) (Layered Unity Platformer) (3:59)
 5. [Party Game Platform](https://youtube.com/watch?v=aJI8R3yk_lU) (2:30)
