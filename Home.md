@@ -7,6 +7,7 @@ Add your team name to this list, make your team name a hyperlink to your video, 
 1. [Smart Rock Climbing](link here) (min:sec)
 2. [Community Library Video](https://drive.google.com/open?id=0B6NjfcdeUT1pWmFuNGdTOE1sOUk) (2:11)
 3. [Rate and Date](https://www.youtube.com/watch?v=dLCeZIUDsgo) (2:56)
+4. [The Gear of Kronos (Layered Unity Platformer)](https://www.youtube.com/watch?v=SehtH2i82Og)
 
 ## Final Projects
 1. [Data Driven C++ Game Engine](https://github.com/JTensai/HiveEngine/wiki)
