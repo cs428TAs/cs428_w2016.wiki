@@ -9,6 +9,7 @@ Add your team name to this list, make your team name a hyperlink to your video, 
 3. [Rate and Date](https://www.youtube.com/watch?v=dLCeZIUDsgo) (2:56)
 4. [The Gear of Kronos](https://www.youtube.com/watch?v=__WBqwHOC7s) (Layered Unity Platformer) (3:59)
 5. [Party Game Platform](https://youtube.com/watch?v=aJI8R3yk_lU) (2:30)
+6. [The Ghost App](https://youtu.be/HsFc2ZDkjN0) (3:44)
 
 ## Final Projects
 1. [Data Driven C++ Game Engine](https://github.com/JTensai/HiveEngine/wiki)
